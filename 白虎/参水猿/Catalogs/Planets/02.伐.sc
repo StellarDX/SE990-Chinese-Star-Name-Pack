@@ -175,22 +175,22 @@ Star "IOT Ori Aa1"
 	ParentBody      "IOT Ori Aa"
 	Class           "O9IIIvar"
 	AbsMagn         -5.73 // 计算的值
-	MassSol         23.1
-	RadSol          8.3
+	MassSol         23.18
+	RadSol          9.10
 	LumBol          68000
-	Teff            32500
+	Teff            31000
 	FeH             0.10
 	Age             0.004 // 0.0055
 
 	BinaryOrbit // SB9_343 2000MNRAS.317..333M
 	{
-		PeriodDays      29.1338
-		SemiMajorAxisKm 91832400 // 132 RSun
-		Eccentricity    0.764
-		Inclination     60
+		PeriodDays      29.13376
+		SemiMajorAxisKm 92049731.2 // 132.32 RSun
+		Eccentricity    0.7452
+		Inclination     62.86
 		AscendingNode   0.0
-		Epoch           2450072.80
-		ArgOfPericenter 310
+		Epoch           2451121.658
+		ArgOfPericenter 122.15
 		MeanAnomaly     0
 	}
 }
@@ -200,10 +200,10 @@ Star "IOT Ori Aa2"
 	DateUpdated     "2024-07-08"
 	ParentBody      "IOT Ori Aa"
 	Class           "B0.8III/IV"
-	MassSol         13.1
-	RadSol          5.4
+	MassSol         13.44
+	RadSol          4.94
 	LumBol          8630
-	Teff            27000
+	Teff            18319
 	Age             0.0094
 }
 
@@ -226,9 +226,10 @@ Star "IOT Ori B/Gaia DR3 3017190477921606400/TIC 427395778/ALS 19593/2MASS J0535
 	Class           "B8III"
 	AbsMagn         -0.77 // 计算的值
 	MassSol         5.12
-	Radius          2606737.88562487 // log(g) = 4.0 cm/s^2
-	LumBol          1327.8053671439752 // 计算的值
+	RadSol          3.03 // Gaia DR3
+	LumBol          526
 	Teff            18000
+	FeH             0.278
 	Age             0.003
 
 	Orbit     

@@ -31,17 +31,17 @@ Star "ALF Cen A/GJ 559 A/HIP 71683/SBC7 520/GALAH 140708001701306/TIC 471011145/
 	Class           "G2V"
 	AbsMagn         4.38
 	MassSol         1.0788
-	RadSol          1.2175
+	RadSol          1.223
 	LumBol          1.5059
-	Teff            5790
-	FeH             0.20
+	Teff            5748
+	FeH             0.26
 	RotationPeriod  679.2
-	Age             4.85
+	Age             6.22
 
 	BinaryOrbit     
 	{
 		Period          79.762
-		Separation      17.493
+		Separation      23.299
 		Eccentricity    0.51947
 		Inclination     79.243
 		AscendingNode   205.073
@@ -59,8 +59,8 @@ Planet "Polyphemus/Coeus/Naranawm/Candidate 1/ALF Cen Ab/Rigil Kentaurus b"
 	DiscMethod      "Imaging"
 	DiscDate        "2021"
 	Class           "GasGiant"
-	Mass            34.52 // 8.77 - 34.52
-	Radius          44646.959 // 3.3 - 7
+	Mass            90 // 150
+	Radius          71488
 	Oblateness      0
 
 	Surface {Preset "Polyphemus.cfg"}
@@ -91,9 +91,10 @@ Planet "Polyphemus/Coeus/Naranawm/Candidate 1/ALF Cen Ab/Rigil Kentaurus b"
 
 	Orbit
 	{
-		PeriodDays      360
-		SemiMajorAxis   1.1
-		Inclination     65
+		//Period          2 // 3
+		SemiMajorAxis   1.64 // 2.23
+		Eccentricity    0.4
+		Inclination     15
 	}
 }
 
@@ -110,12 +111,12 @@ Star "ALF Cen B/GJ 559 B/HIP 71681/TIC 471011144/RAVE J143935.1-605014/ALF2 Cen/
 	Class           "K1V"
 	AbsMagn         5.71
 	MassSol         0.9092
-	RadSol          0.8591
+	RadSol          0.864
 	LumBol          0.4981
-	Teff            5260
-	FeH             0.23
+	Teff            5154
+	FeH             0.22
 	RotationPeriod  880.8
-	Age             5.3
+	Age             6.22
 }
 
 // Object * alf Cen Bb  ---  Not an Object (Error, Artefact, ...)  ---  OID=@7880120   (@@-1,255)  ---  coobox=21758
@@ -181,12 +182,12 @@ Star "比邻/Proxima Cen/Proxima/GJ 551/HIP 70890/AP J14294291-6240465/Gaia DR3 
 	Class           "M5.5Ve"
 	AbsMagn         15.60
 	MassSol         0.1221
-	RadSol          0.1542
+	RadSol          0.162
 	LumBol          0.001567
-	Luminosity      4.92E-5
-	Teff            2992
+	Luminosity      0.00005
+	Teff            2833
 	FeH             0.21
-	RotationPeriod  2155.2
+	RotationPeriod  2037.6
 	Age             4.85
 
 	// Orbit Reference: 
@@ -224,7 +225,7 @@ Planet	"Proxima Cen b/Proxima b/ALF Cen C b"
 	Class          "Terra"
 	DiscMethod     "RadVel"
 	DiscDate       "2016"
-	Mass           1.07
+	Mass           1.055
 	Radius         8291.5781 // 0.94 - 1.4
 	RotationPeriod 402.63048 // 3:2
 	Obliquity      0 // unlikely to have any obliquity
@@ -257,9 +258,9 @@ Planet	"Proxima Cen b/Proxima b/ALF Cen C b"
 
 	Orbit
 	{
-		PeriodDays      11.18418
-		SemiMajorAxis   0.04857
-		Eccentricity    0.0109 // 0.02 by latest data; upper limit is 0.35; 0.15 makes a 3:2 spin-orbital resonance
+		PeriodDays      11.18465
+		SemiMajorAxis   0.04848
+		Eccentricity    0
 		//Inclination     152	 // if co-planar with planet c; other solution: 28
 		//AscendingNode   135  // if co-planar with planet c; other solution: 295
 		ArgOfPericen    310
@@ -291,6 +292,7 @@ Planet	"Proxima Cen c/Proxima c/ALF Cen C c"
 		Inclination     133
 		AscendingNode   331
 		LongofPericen   -4
+		MeanAnomaly     0
 	}
 }
 
@@ -321,8 +323,8 @@ Planet	"Proxima d/Proxima Cen d"
 
 	Orbit
 	{
-		PeriodDays      5.122
-		SemiMajorAxis   0.02885
-		Eccentricity    0.04
+		PeriodDays      5.12338
+		SemiMajorAxis   0.02881
+		Eccentricity    0
 	}
 }

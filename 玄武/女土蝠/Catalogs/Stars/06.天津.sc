@@ -48,22 +48,23 @@ Star "天津三/30 Cyg/HIP 99639/Gaia DR3 2082604907127210240/TIC 186136107/PLX 
 // Object * alf Cyg  ---  Evolved Supergiant  ---  OID=@92338   (@@10605,0)  ---  coobox=98 
 // Object types: Evolved Supergiant,Pulsating Variable,Near-IR Source (λ < 3 µm),Variable Star,Emission-line Star,Double or Multiple Star,Star,Infra-Red Source,UV-emission Source 
 Remove "ALF Cyg"
-Star "天津四/ALF Cyg/TIC 195554360/PLX 4935/50 Cyg/ADS 14172 A/AG+45 1730/ALS 11488/BD+44 3541/CCDM J20415+4517A/CEL 5144/CSI+44 3541 1/EM* MWC 351/FK5 777/GC 28846/GCRV 12971/GEN# +1.00197345/GSC 03574-03347/HD 197345/HIC 102098/HIP 102098/HR 7924/IDS 20380+4455 A/IRC +50337/JP11 3264/LS III +45 15/MCW 940/N30 4579/PMC 90-93 546/PPM 60323/RAFGL 2633/ROT 3019/SAO 49941/SKY# 39204/SV* ZI 1938/TD1 27159/TYC 3574-3347-1/UBV 17953/UBV M 25099/V* ALF Cyg/[HFE83] 1387/[KW97] 48-33/2MASS J20412592+4516491/PLX 4935.00/WDS J20414+4517A/Deneb/uvby98 100197345/WEB 18466"
+Star "天津四/ALF Cyg/Gaia DR4 2070407492050905984/TIC 195554360/PLX 4935/50 Cyg/ADS 14172 A/AG+45 1730/ALS 11488/BD+44 3541/CCDM J20415+4517A/CEL 5144/CSI+44 3541 1/EM* MWC 351/FK5 777/GC 28846/GCRV 12971/GEN# +1.00197345/GSC 03574-03347/HD 197345/HIC 102098/HIP 102098/HR 7924/IDS 20380+4455 A/IRC +50337/JP11 3264/LS III +45 15/MCW 940/N30 4579/PMC 90-93 546/PPM 60323/RAFGL 2633/ROT 3019/SAO 49941/SKY# 39204/SV* ZI 1938/TD1 27159/TYC 3574-3347-1/UBV 17953/UBV M 25099/V* ALF Cyg/[HFE83] 1387/[KW97] 48-33/2MASS J20412592+4516491/PLX 4935.00/WDS J20414+4517A/Deneb/uvby98 100197345/WEB 18466"
 {
-	DateUpdated     "2024-06-09"
+	DateUpdated     "2026-12-02"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
-	RA              20 41 25.91514
-	Dec             45 16 49.2197
-	Parallax        2.31
+	RA              20.6905326652395467 // Gaia DR4
+	Dec             45.2803419464489
+	Parallax        2.1375459579339093
 	AppMagn         1.25
 	Class           "A2Ia"
 	// Measures     
-	AbsMagn         -8.38
-	MassSol         19
-	RadSol          203
-	LumBol          196000
-	Teff            8525
-	FeH             -0.25
+	AbsMagn         -7.835
+	MassSol         8.8
+	RadSol          136
+	LumBol          117500
+	Teff            8900
+	FeH             -0.2
+	Age             0.0102
 }
 
 // Object * nu. Cyg  ---  Double or Multiple Star  ---  OID=@31842   (@@10897,0)  ---  coobox=48 
