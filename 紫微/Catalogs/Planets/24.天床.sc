@@ -4,16 +4,16 @@ Remove "RR UMi A" {ParentBody "RR UMi"}
 Remove "RR UMi B" {ParentBody "RR UMi"}
 Star "RR UMi A"
 {
-	DateUpdated     "2024-05-02"
+	DateUpdated     "2026-12-04"
 	ParentBody      "V* RR UMi"
-	Class           "M4.5III"
+	Class           "M5III"
 	AbsMagn         -1.11
 	MassSol         1.15
-	RadSol          59.8
-	LumBol          756.7
-	Teff            3464
+	RadSol          113.93
+	LumBol          1583
+	Teff            3410
 
-	BinaryOrbit     
+	BinaryOrbit
 	{
 		PeriodDays      748.9
 		Eccentricity    0.13

@@ -3,7 +3,7 @@
 Remove "GAM UMi"
 Star "太子(北极)/北极一/GAM UMi/Gaia DR3 1696877570753454208/HIP 75097/TIC 230065619/PLX 3484/13 UMi/AG+72 399/BD+72 679/CSV 101502/FK5 569/GC 20692/GCRV 8907/GEN# +1.00137422/GSC 04414-02314/HD 137422/HIC 75097/HR 5735/IRAS 15207+7200/IRC +70129/JP11 2602/N30 3464/PMC 90-93 403/PPM 8887/ROT 2184/SAO 8220/SKY# 27791/TD1 18228/TYC 4414-2314-1/UBV 13257/UBV M 20766/V* GAM UMi/[HFE83] 1097/2MASS J15204375+7150024/SV* ZI 1129/PLX 3484.00/Pherkad/uvby98 100137422/WEB 12807/Gaia DR2 1696877570752028288"
 {
-	DateUpdated     "2024-04-26"
+	DateUpdated     "2026-12-04"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              15 20 43.7035316402
 	Dec             71 50 2.491637684
@@ -12,10 +12,11 @@ Star "太子(北极)/北极一/GAM UMi/Gaia DR3 1696877570753454208/HIP 75097/TI
 	Class           "A2III"
 	// Measures     
 	AbsMagn         -2.84
-	MassSol         2.78036464875003 // log(g) = 2.53 cm/s^2
+	MassSol         4.8
 	RadSol          15
-	LumBol          1100
+	LumBol          1050
 	Teff            8280
+	Age             0.1
 }
 
 // Object * bet UMi  ---  Variable Star  ---  OID=@390420   (@@6721,7)  ---  coobox=1728 
@@ -23,7 +24,7 @@ Star "太子(北极)/北极一/GAM UMi/Gaia DR3 1696877570753454208/HIP 75097/TI
 Remove "BET UMi"
 Star "帝/北极二/北极星(汉)/BET UMi/HIP 72607/TIC 229540730/PLX 3373/7 UMi/AG+74 412/BD+74 595/CCDM J14506+7410A/CSI+74 595 1/CSV 101477/FK5 550/GC 20029/GCRV 8646/GSC 04416-01799/HD 131873/HIC 72607/HR 5563/IDS 14510+7434 A/IRAS 14508+7421/IRC +70125/JP11 2549/N30 3361/Kochab/NSV 6846/PMC 90-93 390/PPM 8758/RAFGL 1740/ROT 2127/SAO 8102/SKY# 26960/SV* ZI 1097/TD1 17825/TYC 4416-1799-1/UBV 12983/UBV M 20451/USNO 853/[HFE83] 1055/[L91b] 244/2MASS J14504235+7409199/PLX 3373.00/WDS J14507+7409A/uvby98 100131873/WEB 12482/** BUP 159A/GEN# +1.00131873"
 {
-	DateUpdated     "2024-04-26"
+	DateUpdated     "2026-12-04"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              14 50 42.3258
 	Dec             74 9 19.8142
@@ -32,11 +33,13 @@ Star "帝/北极二/北极星(汉)/BET UMi/HIP 72607/TIC 229540730/PLX 3373/7 UM
 	Class           "K4III"
 	// Measures     
 	AbsMagn         -0.83
-	MassSol         2.2
-	RadSol          42.06
-	LumBol          390
-	Teff            4030
-	FeH             -0.29
+	MassSol         1.3
+	RadSol          44.13
+	LumBol          454
+	Teff            4008
+	FeH             -0.27
+	RotationPeriod  15000 // 154968
+	Age             2.95
 }
 
 // Object * 5 UMi  ---  Variable Star  ---  OID=@390390   (@@6405,16)  ---  coobox=1730 
@@ -72,18 +75,20 @@ StarBarycenter "后宫/北极四/4 UMi/HIP 69112/Gaia DR3 1714135092946125184/TI
 Remove "HD 112028"
 Star "天枢(北极)/纽星/北极五/北极星(唐)/HD 112028/HIP 62572/Gaia DR3 1726095477354219648/TIC 159117671/PLX 2960/ADS 8682 A/AG+83 328/BD+84 290/CCDM J12492+8325A/GC 17443/GCRV 7692/GEN# +1.00112028/GSC 04633-01785/HIC 62572/HR 4893/IDS 12484+8357 A/N30 2961/PPM 2217/ROT 1902/SAO 2102/SKY# 23865/TYC 4633-1785-1/UBV 11604/WDS J12492+8325A/** STF 1694/PMSC 12484+8357A/2MASS J12491373+8324465/WEB 11105/Gaia DR2 1726095477354219648"
 {
-	DateUpdated     "2024-04-27"
+	DateUpdated     "2026-12-04"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              12 49 13.7347330152
 	Dec             83 24 46.43213166
 	Parallax        7.7658
 	AppMagn         5.35
-	Class           "A1IV_sh"
+	Class           "A0IIsp"
 	// Measures     
 	AbsMagn         -0.2 // 计算的值
-	//MassSol          // log(g) = 2.88 cm/s^2 (?)
-	Radius          3428702.53864536 // 计算的值
-	LumBol          174
+	MassSol         2.4
+	RadSol          4.4
+	LumBol          135
 	Teff            9443
 	FeH             -0.39
+	RotationPeriod  19.176
+	Age             0.387
 }

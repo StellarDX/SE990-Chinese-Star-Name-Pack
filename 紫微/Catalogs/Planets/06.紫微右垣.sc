@@ -43,7 +43,7 @@ Star "ALF Dra B"
 // Object types: High Proper Motion Star,Pulsating Variable,Rotating Variable,Emission-line Star,Be Star,Variable Star,Near-IR Source (λ < 3 µm),Star,Infra-Red Source,UV-emission Source 
 Star "KAP Dra A"
 {
-	DateUpdated     "2024-04-27"
+	DateUpdated     "2026-12-04"
 	ParentBody      "KAP Dra"
 	Class           "B6IIIe"
 	AbsMagn         -1.95
@@ -55,7 +55,11 @@ Star "KAP Dra A"
 
 	BinaryOrbit
 	{
-		PeriodDays      61.555
+		PeriodDays      61.5496
+		Separation      0.487
+		Eccentricity    0
+		Inclination     130.0
+		AscendingNode   118.0
 		Epoch           2449980.22
 	}
 }

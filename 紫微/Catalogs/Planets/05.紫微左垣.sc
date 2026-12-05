@@ -67,16 +67,16 @@ Remove "TET Dra A" {ParentBody "TET Dra"}
 Remove "TET Dra B" {ParentBody "TET Dra"}
 Star "TET Dra A"
 {
-	DateUpdated     "2024-04-27"
+	DateUpdated     "2026-12-04"
 	ParentBody      "GJ 9538"
 	Class           "F9V"
 	AbsMagn         2.39
-	MassSol         1.53
-	RadSol          2.83
-	LumBol          9.998
-	Teff            6105
-	FeH             +0.19
-	Age             2.03
+	MassSol         1.553
+	RadSol          2.633
+	LumBol          9.20
+	Teff            6916
+	FeH             0.20
+	Age             2.40
 
 	BinaryOrbit
 	{
@@ -94,23 +94,26 @@ Star "TET Dra B"
 	DateUpdated     "2024-04-27"
 	ParentBody      "GJ 9538"
 	Class           ""
-	MassSol         0.46
+	MassSol         0.62
+	RadSol          0.57
+	LumBol          0.07124950151764589 // 计算的值
+	Teff            3950
 }
 
 // Object * eta Dra  ---  High Proper Motion Star  ---  OID=@387849   (@@9276,4)  ---  coobox=1250 
 // Object types: High Proper Motion Star,Double or Multiple Star,Near-IR Source (λ < 3 µm),Variable Star,Star,Infra-Red Source,UV-emission Source,X-ray Source 
 Star "ETA Dra A"
 {
-	DateUpdated     "2024-04-27"
+	DateUpdated     "2026-12-04"
 	ParentBody      "ETA Dra"
 	Class           "G8IIIab"
 	AbsMagn         +0.58
 	MassSol         2.55
-	RadSol          11
-	LumBol          60
-	Teff            5055
-	FeH             -0.04
-	Age             0.550
+	RadSol          10.46
+	LumBol          65.6
+	Teff            5018
+	FeH             -0.088
+	Age             0.650
 
 	BinaryOrbit
 	{
@@ -120,23 +123,27 @@ Star "ETA Dra A"
 
 Star "ETA Dra B"
 {
-	DateUpdated     "2024-04-27"
+	DateUpdated     "2026-12-04"
 	ParentBody      "ETA Dra"
 	Class           "K2V"
+	MassSol         0.672
+	RadSol          0.577
+	LumBol          0.206
+	Teff            5114
 }
 
 // Object * zet Dra  ---  Double or Multiple Star  ---  OID=@362863   (@@8824,0)  ---  coobox=1210 
 // Object types: Near-IR Source (λ < 3 µm),Double or Multiple Star,Star,Infra-Red Source,UV-emission Source 
 Star "ZET Dra A"
 {
-	DateUpdated     "2024-04-27"
+	DateUpdated     "2026-12-04"
 	ParentBody      "ZET Dra"
 	Class           "B6III"
 	AbsMagn         -1.88
-	MassSol         3.5
-	RadSol          2.3
-	LumBol          148
-	Teff            13397
+	MassSol         5.940
+	RadSol          6.19
+	LumBol          883
+	Teff            15000
 	FeH             -0.95
 
 	BinaryOrbit // 未知，程序生成
@@ -153,9 +160,10 @@ Star "ZET Dra A"
 
 Star "ZET Dra B"
 {
-	DateUpdated     "2024-04-27"
+	DateUpdated     "2026-12-04"
 	ParentBody      "ZET Dra"
-	Class           "B1.7?"
+	Class           ""
+	MassSol         3.645
 }
 
 // Object * ups Dra  ---  Spectroscopic Binary  ---  OID=@300118   (@@7861,0)  ---  coobox=858 
