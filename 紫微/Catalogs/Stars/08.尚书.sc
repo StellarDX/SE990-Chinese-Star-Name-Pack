@@ -24,7 +24,7 @@ Star "f Dra/HIP 85805/Gaia DR3 1637308298502075904/TIC 219895046/PLX 4006/27 Dra
 Remove "15 Dra"
 Star "尚书二/15 Dra/HIP 80650/Gaia DR3 1649549642491581312/TIC 230087513/PLX 3763/IRAS F16280+6852/AG+68 678/BD+69 850/BIS 208/FK5 619/GC 22194/GCRV 9494/GEN# +1.00149212/GSC 04419-02886/HD 149212/HGAM 655/HIC 80650/HR 6161/IRAS 16279+6852/JP11 2773/N30 3697/PMC 90-93 441/PPM 19895/ROT 2359/SAO 17107/SKY# 29678/TD1 19292/TYC 4419-2886-1/UBV 14005/UBV M 21516/[HFE83] 1179/uvby98 100149212/2MASS J16275902+6846053/ALS 16521/PLX 3763.00/Renson 42190/WEB 13641/Gaia DR2 1649549642491581312"
 {
-	DateUpdated     "2024-04-28"
+	DateUpdated     "2026-12-06"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              16 27 59.0145650664
 	Dec             68 46 5.293510572
@@ -33,10 +33,11 @@ Star "尚书二/15 Dra/HIP 80650/Gaia DR3 1649549642491581312/TIC 230087513/PLX 
 	Class           "B9.5IV"
 	// Measures     
 	AbsMagn         -0.93
-	//MassSol          // log(g) = 2.624 cm/s^2
-	RadSol          3.3
-	LumBol          285.53
-	Teff            9980
+	MassSol         2.6
+	RadSol          4.9
+	LumBol          213
+	Teff            9994
+	Age             0.306
 }
 
 // Object * g Dra  ---  Star  ---  OID=@375622   (@@8835,7)  ---  coobox=1212 
@@ -58,7 +59,7 @@ StarBarycenter "尚书三/g Dra/HIP 81660/AP J16405512+6435204/TIC 198279370/PLX
 Remove "HD 148293"
 Star "尚书四(?)/HD 148293/HIP 80161/Gaia DR3 1649746523792049408/TIC 230080609/PLX 3737/AG+69 653/BD+69 845/GC 22062/GCRV 9438/GEN# +1.00148293/GSC 04419-02885/HIC 80161/HR 6126/IRAS 16219+6913/IRC +70133/N30 3676/PPM 19847/ROT 2341/SAO 17062/SKY# 29509/TYC 4419-2885-1/2MASS J16214873+6906337/PLX 3737.00/Gmb 2347/Gaia DR1 1649746519496773760/WEB 13569/Gaia DR2 1649746523792049408"
 {
-	DateUpdated     "2024-04-28"
+	DateUpdated     "2026-12-06"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              16 21 48.7107861744
 	Dec             69 6 33.81456006
@@ -66,7 +67,12 @@ Star "尚书四(?)/HD 148293/HIP 80161/Gaia DR3 1649746523792049408/TIC 23008060
 	AppMagn         5.264
 	Class           "K2III"
 	// Measures     
-	AbsMagn         0.55 // 计算的值
+	MassSol         2.425
+	RadSol          12.075
+	LumBol          70.83464479398646 // 计算的值
+	Teff            4819 // Gaia DR4
+	FeH             0.284
+	Age             0.93325430079699104353209661168365 // log(Age) = 8.97
 }
 
 // Object * h Dra  ---  Spectroscopic Binary  ---  OID=@362744   (@@8817,0)  ---  coobox=1209 

@@ -17,41 +17,41 @@ Barycenter "ALF UMi A"
 
 Star "ALF UMi Aa"
 {
-	DateUpdated     "2024-04-29"
+	DateUpdated     "2026-12-06"
 	ParentBody      "ALF UMi A"
-	Class           "F8Ib"
+	Class           "F7Ib"
 	AbsMagn         -3.6
-	MassSol         5.4
-	RadSol          37.5
+	MassSol         5.13
+	RadSol          46.27
 	LumBol          1260
 	Teff            6015
 	FeH             1.12
-	RotationPeriod  2856
+	RotationPeriod  2406.96
 	Age             0.045 // 0.067
 
 	BinaryOrbit
 	{
-		Period          29.59
-		Separation      2.90
-		Eccentricity    0.608
-		Inclination     146.2
-		AscendingNode   191.4
-		Epoch           2447037.444665142334998
-		ArgOfPericenter 303.01
+		Period          29.416
+		Separation      17.181697612731814 // 0.12955"
+		Eccentricity    0.6354
+		Inclination     127.57
+		AscendingNode   201.28
+		Epoch           2457691.924845783
+		ArgOfPericenter 304.54
 		MeanAnomaly     0
 	}
 }
 
 Star "ALF UMi Ab"
 {
-	DateUpdated     "2024-04-29"
+	DateUpdated     "2026-12-06"
 	ParentBody      "ALF UMi A"
-	Class           ""
+	Class           "F6V"
 	AbsMagn         3.6
-	MassSol         1.26
+	MassSol         1.316
 	RadSol          1.04
 	LumBol          3
-	Teff            7448.86707675817 // 计算的值
+	Teff            7449.081226259667 // 计算的值
 	Age             0.500
 }
 
@@ -106,18 +106,18 @@ Star "DEL UMi B"
 Remove "EPS UMi A"{ParentBody "EPS UMi"}
 Remove "EPS UMi Aa"{ParentBody "EPS UMi A"}
 Remove "EPS UMi Ab"{ParentBody "EPS UMi A"}
-Remove "EPS UMi B"{ParentBody "EPS UMi"}
+Remove "EPS UMi B"{ParentBody "EPS UMi"} // B为光学伴星
 Star "EPS UMi A"
 {
-	DateUpdated     "2024-04-29"
+	DateUpdated     "2026-12-06"
 	ParentBody      "HIP 82080"
 	Class           "G5III"
 	AbsMagn         -0.922
-	MassKg          5.39266347448207e+30 // log(g) = 2.167 cm/s^2
-	RadSol          22.5 // Gaia DR3
-	LumBol          282.108510141743 // 计算的值
-	Teff            4987
-	FeH             -0.681
+	MassSol         3.50
+	RadSol          17.827888908356968 // log(g) = 2.48 g/s^2
+	LumBol          222.35670139413722 // 计算的值
+	Teff            5279
+	FeH             0.1
 
 	BinaryOrbit
 	{
@@ -139,15 +139,16 @@ Star "EPS UMi B"
 // Object types: High Proper Motion Star,Near-IR Source (λ < 3 µm),Star,Infra-Red Source 
 Star "HD 217382 A"
 {
-	DateUpdated     "2024-04-29"
+	DateUpdated     "2026-12-07"
 	ParentBody      "HD 217382"
 	Class           "K4III"
 	AbsMagn         -0.49
-	MassKg          9.05402587258861e+30 // log(g) = 1.96 cm/s^2
-	RadSol          37
-	LumBol          317.99
-	Teff            4105
-	FeH             +0.09
+	MassSol         1.24
+	RadSol          31
+	LumBol          286
+	Teff            4236
+	FeH             -0.09
+	Age             2.9
 
 	BinaryOrbit // 系统生成
 	{

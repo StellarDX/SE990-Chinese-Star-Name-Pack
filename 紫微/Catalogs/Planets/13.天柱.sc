@@ -1,12 +1,12 @@
 // Object * 59 Dra b  ---  Extra-solar Planet Candidate  ---  OID=@3996380   (@@-1,255)  ---  coobox=889 
 // Object types: Star,Extra-solar Planet Candidate 
 Remove "HD 180777 b" {ParentBody "HD 180777"}
-Planet "59 Dra b/HD 180777b"
+Star "59 Dra b/HD 180777 b" // 已被证实为褐矮星
 {
 	ParentBody     "59 Dra"
 	DiscMethod     "RadVel"
 	DiscDate       "2006"
-	MassJup        25.0
+	MassJup        25
 
 	Orbit
 	{
@@ -47,15 +47,15 @@ Barycenter "天柱五/40 Dra/1RXS J180004.5+800000/HIP 88127/Gaia DR3 2294405721
 
 Star "40 Dra A"
 {
-	DateUpdated     "2024-04-29"
+	DateUpdated     "2026-12-05"
 	ParentBody      "40 Dra"
 	Class           "F7V"
-	AbsMagn         2.69 // 计算的值
-	MassKg          2.36572560840644e+30 // log(g) = 3.814 cm/s^2
-	RadSol          2.2375 // Gaia DR3
-	LumBol          6.27792148359045 // 计算的值
-	Teff            6108
-	FeH             -0.321
+	MassSol         1.3035
+	RadSol          2.125 // Gaia DR4
+	LumBol          6.084765314313791 // 计算的值
+	Teff            6219
+	FeH             -0.009
+	Age             3.6286911038577249346746029863046 // log(Age) = 9.55975
 
 	BinaryOrbit // SB9_1032 1995AstL...21..247T
 	{
@@ -73,14 +73,14 @@ Star "40 Dra B"
 {
 	ParentBody      "40 Dra"
 	Class           "F8V"
-	MassSol         1.30
+	MassSol         1.20
 }
 
 // Object * 41 Dra  ---  Spectroscopic Binary  ---  OID=@316082   (@@6677,0)  ---  coobox=981 
 // Object types: High Proper Motion Star,Near-IR Source (λ < 3 µm),Double or Multiple Star,Spectroscopic Binary,Star,Infra-Red Source 
 Barycenter "天柱增五/41 Dra/HIP 88136/Gaia DR3 2294405824838599808/TIC 288468229/2MASS J18000921+8000144/PLX 4176/SBC9 1501/ADS 11061 A/AG+79 491/BD+79 571/CCDM J18002+8000A/CSI+79 571 1/GC 24669/GCRV 10550/GEN# +1.00166866/GSC 04578-01433/HD 166866/HIC 88136/HR 6810/IDS 18076+7959 A/IRAS 18038+7959/N30 4020/PPM 3147/ROT 2571/SAO 8996/SKY# 32644/TYC 4578-1433-1/UBV 15474/UBV M 22732/uvby98 100166866/WDS J18002+8000Aa,Ab/** BAG 6/WDS J18002+8000A/PMSC 18075+7959A/PMSC 18075+7959Aab/** STF 2308A/WEB 14887/Gaia DR2 2294405824838599808"
 {
-	DateUpdated     "2024-04-29"
+	DateUpdated     "2026-12-05"
 	ParentBody      "ADS 11061"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              18 0 9.1817075904
@@ -92,10 +92,15 @@ Barycenter "天柱增五/41 Dra/HIP 88136/Gaia DR3 2294405824838599808/TIC 28846
 
 Star "41 Dra A"
 {
-	DateUpdated     "2024-04-29"
+	DateUpdated     "2026-12-05"
 	ParentBody      "41 Dra"
 	Class           "F7V"
-	AbsMagn         2.28 // 计算的值
+	MassSol         1.435
+	RadSol          2.53 // Gaia DR4
+	LumBol          8.985722813741297 // 计算的值
+	Teff            6283
+	FeH             0.069
+	Age             3.0373860919461048326128431383015 // log(Age) = 9.4825
 
 	BinaryOrbit // 2004A&A.409.245 Tok. et al.
 	{

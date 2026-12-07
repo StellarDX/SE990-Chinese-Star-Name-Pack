@@ -124,26 +124,28 @@ Remove "CHI Dra A" {ParentBody "CHI Dra"}
 Remove "CHI Dra B" {ParentBody "CHI Dra"}
 Star "CHI Dra A"
 {
-	DateUpdated     "2024-04-29"
+	DateUpdated     "2026-12-05"
 	ParentBody      "GJ 713"
 	Class           "F7V"
 	AbsMagn         4.04
-	MassSol         1.029
-	RadSol          1.20
-	LumBol          1.86
-	Teff            6150
-	FeH             -0.41
+	MassSol         1.028
+	RadSol          1.159
+	LumBol          1.88
+	Teff            6277
+	FeH             -0.51
+	RotationPeriod  561.36
 	Age             5.3
 
 	BinaryOrbit
 	{
-		Period          0.7680599
-		Separation      15.4388723337401 // 0.1244 asec
-		Eccentricity    0.428
-		Inclination     74.42
-		AscendingNode   230.30
-		Epoch           2446004.685823869425803
-		ArgOfPericenter 299.3
+		PeriodDays      280.551
+		Separation      0.9942792683909287 // 0.1234 asec
+		PericenterDist  0.58
+		Eccentricity    0.4244
+		Inclination     73.65
+		AscendingNode   230.4
+		Epoch           2457226.13
+		ArgOfPericenter 297.77
 		MeanAnomaly     0
 	}
 }
@@ -152,7 +154,7 @@ Star "CHI Dra B"
 {
 	ParentBody      "GJ 713"
 	Class           "K0V"
-	MassSol         0.748
+	MassSol         0.735
 	RadSol          0.73
 	LumBol          0.29
 	Teff            4940

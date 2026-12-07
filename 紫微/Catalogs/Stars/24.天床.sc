@@ -3,7 +3,7 @@
 Remove "HD 124730"
 Star "天床一/HD 124730/HIP 69373/Gaia DR3 1674016662427974400/TIC 313302924/PLX 3236/AG+69 566/BD+70 778/DO 34594/FK5 3128/GC 19189/GCRV 8318/GEN# +1.00124730/GSC 04403-02218/HIC 69373/HR 5334/IRAS 14111+6939/IRC +70123/N30 3222/NSV 6593/PPM 18907/RAFGL 1690/SAO 16305/SKY# 25938/TYC 4403-2218-1/[DS98] 206/2MASS J14120399+6925573/PLX 3236.00/WEB 12096/Gaia DR2 1674016662427509504"
 {
-	DateUpdated     "2024-05-02"
+	DateUpdated     "2026-12-06"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              14 12 4.0096611597
 	Dec             69 25 57.170958187
@@ -11,7 +11,12 @@ Star "天床一/HD 124730/HIP 69373/Gaia DR3 1674016662427974400/TIC 313302924/P
 	AppMagn         5.24
 	Class           "M2III"
 	// Measures     
-	AbsMagn         -0.46 // 计算的值
+	MassSol         2.075
+	RadSol          48.9
+	LumBol          474.741820317336 // 计算的值
+	Teff            3853 // Gaia DR4
+	FeH             0.604
+	Age             1.4791083881682074221993463468552 // log(Age) = 9.17
 }
 
 // Object HD 136064  ---  High Proper Motion Star  ---  OID=@402235   (@@7941,0)  ---  coobox=1614 

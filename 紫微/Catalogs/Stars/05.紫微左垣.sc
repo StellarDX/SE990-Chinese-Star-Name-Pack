@@ -73,7 +73,7 @@ StarBarycenter "少弼/紫微左垣五/UPS Dra/HIP 92782/Gaia DR3 22658890286997
 Remove "73 Dra"
 Star "上卫(紫微左垣)/紫微左垣六/73 Dra/Gaia DR3 2277996747665651968/TIC 333784916/PLX 4905/AG+74 611/BD+74 872/CSV 102004/FK5 770/GC 28639/GCRV 12871/GEN# +1.00196502/GSC 04459-00947/HD 196502/HIC 101260/HIP 101260/HR 7879/IRAS 20322+7446/N30 4547/PMC 90-93 543/PPM 10583/ROT 3002/SAO 9802/SKY# 38840/TD1 27028/TYC 4459-947-1/UBV 17884/UBV M 25007/V* AF Dra/[HFE83] 1376/2MASS J20313042+7457166/PLX 4905.00/Renson 54780/Gaia DR1 2277996743368903040/uvby98 100196502/WEB 18293/Gaia DR2 2277996747665651968"
 {
-	DateUpdated     "2024-04-27"
+	DateUpdated     "2026-12-06"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              20 31 30.4066960752
 	Dec             74 57 16.653861468
@@ -81,12 +81,12 @@ Star "上卫(紫微左垣)/紫微左垣六/73 Dra/Gaia DR3 2277996747665651968/T
 	AppMagn         5.185
 	Class           "A9:VpCrSrEu"
 	// Measures     
-	AbsMagn         -0.15 // 计算的值
-	MassSol         2.87968024727 // log(g) = 3.591 cm/s^2
-	RadSol          4.5 // Gaia DR3
-	LumBol          153.85962103629288 // 计算的值
-	Teff            9583
-	FeH             0.740
+	MassSol         2.805
+	RadSol          3.8
+	LumBol          83.950737419667 // 计算的值
+	Teff            8963 // Gaia DR4
+	FeH             0.799
+	Age             0.34080032480036499351506761645379 // log(Age) = 8.5325 - 8.5375
 }
 
 // Object * pi. Cep  ---  Spectroscopic Binary  ---  OID=@252419   (@@5828,5)  ---  coobox=947 
