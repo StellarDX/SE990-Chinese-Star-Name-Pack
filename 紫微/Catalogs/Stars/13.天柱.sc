@@ -11,6 +11,7 @@ Star "天柱一/76 Dra/Gaia DR3 2298839158800911616/TIC 315755539/2MASS J2042351
 	AppMagn         5.75
 	Class           "A0V"
 	// Measures     
+	AbsMagn         0.6260040526220881 // +0.0175 - 0.0225
 	MassSol         2.59
 	RadSol          2.625
 	LumBol          54.930074646175115 // 计算的值
@@ -32,6 +33,7 @@ Star "天柱二/77 Dra/Gaia DR3 2284809424791725952/TIC 264153750/2MASS J2105292
 	AppMagn         5.907
 	Class           "B8Vn"
 	// Measures     
+	AbsMagn         0.23648776556548434 // -0.011
 	MassSol         3.07
 	RadSol          2.5175
 	LumBol          92.49687841146337 // 计算的值

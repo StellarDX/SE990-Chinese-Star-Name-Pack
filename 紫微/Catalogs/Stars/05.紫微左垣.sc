@@ -81,6 +81,7 @@ Star "上卫(紫微左垣)/紫微左垣六/73 Dra/Gaia DR3 2277996747665651968/T
 	AppMagn         5.185
 	Class           "A9:VpCrSrEu"
 	// Measures     
+	AbsMagn         -0.24284197250241515 // +0.095
 	MassSol         2.805
 	RadSol          3.8
 	LumBol          83.950737419667 // 计算的值

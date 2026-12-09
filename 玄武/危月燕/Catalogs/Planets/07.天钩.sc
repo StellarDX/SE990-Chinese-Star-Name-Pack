@@ -69,17 +69,18 @@ Planet "ETA Cep c(?)"
 // Object types: High Proper Motion Star,Near-IR Source (λ < 3 µm),Double or Multiple Star,Variable Star,High Proper Motion Star,Star,Infra-Red Source,UV-emission Source,X-ray Source 
 Star "ALF Cep A"
 {
-	DateUpdated     "2024-06-14"
+	DateUpdated     "2026-12-07"
 	ParentBody      "ALF Cep"
 	Class           "A8Vn"
 	AbsMagn         1.57
-	MassSol         2.00
-	DimensionsSol   (5.646, 4.35, 5.646)
-	LumBol          17
-	Teff            7700
+	MassSol         1.92
+	DimensionsSol   (5.48, 4.324, 5.48)
+	LumBol          18.1
+	Teff            8558
+	Temperature     (6574, 8558, 6574)
 	FeH             0.09
 	RotationPeriod  12.11
-	Age             0.82
+	Age             0.99
 }
 
 // Object * ksi Cep A  ---  Spectroscopic Binary  ---  OID=@3552160   (@@77093,13)  ---  coobox=637 
@@ -107,37 +108,41 @@ Barycenter "KSI Cep A/Gaia DR3 2218144110660778368/TYC 4271-2620-1/UCAC4 774-050
 
 Star "KSI Cep Aa"
 {
-	DateUpdated     "2024-06-14"
+	DateUpdated     "2026-12-07"
 	ParentBody      "KSI Cep A"
 	Parallax        32.12
 	AppMagn         4.45
-	Class           "kA2.5hF2mF2(IV)"
+	Class           "A3Vm"
 	AbsMagn         1.79
-	MassSol         1.045
-	RadSol          2.325 // Gaia DR3
-	LumBol          11.6531169388908 // 计算的值
-	Teff            6994
-	FeH             -0.111
+	MassSol         1.721
+	RadSol          1.3566910952315014 // 计算的值
+	LumBol          6.6
+	Teff            7943
+	Age             0.200
 
 	BinaryOrbit // VB6_CIA2014a MCA_69Aa, Gr.2
 	{
-		Period          2.2449
-		Separation      2.30452485486364 // 0.074 asec
-		Eccentricity    0.481
-		Inclination     71.0
-		AscendingNode   89.6
-		Epoch           2440948.491969264578074
-		ArgOfPericenter 273.0
+		Period          2.245
+		Separation      2.1308079313406223 // 0.072 asec
+		Eccentricity    0.460
+		Inclination     67.447
+		AscendingNode   272.995
+		Epoch           2440131.0799283925
+		ArgOfPericenter 270.354
 		MeanAnomaly     0
 	}
 }
 
 Star "KSI Cep Ab"
 {
-	DateUpdated     "2024-06-14"
+	DateUpdated     "2026-12-07"
 	ParentBody      "KSI Cep A"
 	Class           "F2III" // RR Lyr?
-	MassSol         0.408
+	MassSol         0.512
+	RadSol          1.1226791725200722 // 计算的值
+	LumBol          1.8
+	Teff            6310
+	Age             0.525
 }
 
 // Object * ksi Cep B  ---  High Proper Motion Star  ---  OID=@200379   (@@6923,3)  ---  coobox=637 
@@ -148,13 +153,12 @@ Star "KSI Cep B/Gaia DR3 2218144866573662848/TYC 4271-2619-1/ASCC 147350/1RXS J2
 	ParentBody      "KSI Cep"
 	Parallax        32.1835
 	AppMagn         6.342
-	Class           "F8V" // 双星?
-	AbsMagn         3.88 // 计算的值
-	MassKg          2.19995353452995e+30 // log(g) = 4.264 cm/s^2
-	RadSol          1.28525 // Gaia DR3
-	LumBol          2.091827851537 // 计算的值
+	Class           "F8V"
+	MassSol         1.14
+	RadSol          1.28
+	LumBol          2.08
 	Teff            6123
-	FeH             -0.275
+	Age             3.98
 }
 
 // Object * omi Cep A  ---  High Proper Motion Star  ---  OID=@11467972   (@@-1,255)  ---  coobox=930 

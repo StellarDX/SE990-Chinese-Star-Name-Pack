@@ -35,7 +35,7 @@ Star "2MASS J06462756+7935045/TIC 141523122/WISEP J064627.10+793457.8/WISEA J064
 
 // Object HD 33564b  ---  Extra-solar Planet  ---  OID=@4071855   (@@-1,255)  ---  coobox=2430 
 // Object types: Extra-solar Planet,Star,Extra-solar Planet Candidate 
-Remove "HD 33564 b"
+Remove "HD 33564 b"{ParentBody "HD 33564"}
 Planet	"HD 33564 b"
 {
 	DateUpdated     "2024-04-29"

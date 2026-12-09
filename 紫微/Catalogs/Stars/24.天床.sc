@@ -11,6 +11,7 @@ Star "天床一/HD 124730/HIP 69373/Gaia DR3 1674016662427974400/TIC 313302924/P
 	AppMagn         5.24
 	Class           "M2III"
 	// Measures     
+	AbsMagn         -0.5524279423294309 // +0.0925
 	MassSol         2.075
 	RadSol          48.9
 	LumBol          474.741820317336 // 计算的值
@@ -29,9 +30,10 @@ Star "天床二/HD 136064/GJ 9517/GJ 580.2/HIP 74605/Gaia DR3 164542561489396774
 	RA              15 14 38.3389842926
 	Dec             67 20 48.198556893
 	Parallax        39.5487
-	AppMagn         5.15 // Stellarium
+	AppMagn         5.24 // Stellarium
 	Class           "F8V"
 	// Measures     
+	AbsMagn         3.225611062163985 // -50E-6
 	MassSol         1.243
 	RadSol          1.875 // Gaia DR4
 	LumBol          4.48939361213966 // 计算的值
@@ -53,6 +55,7 @@ Star "天床三/HD 141653/HIP 77277/Gaia DR3 1639947946747724160/TIC 198516945/P
 	AppMagn         5.194
 	Class           "A2IV"
 	// Measures     
+	AbsMagn         0.43327961033906126 // +0.0425
 	MassSol         2.6125
 	RadSol          2.925 // Gaia DR4
 	LumBol          53.2713654425175 // 计算的值

@@ -67,6 +67,7 @@ Star "尚书四(?)/HD 148293/HIP 80161/Gaia DR3 1649746523792049408/TIC 23008060
 	AppMagn         5.264
 	Class           "K2III"
 	// Measures     
+	AbsMagn         0.4490698005329535 // +0.1025
 	MassSol         2.425
 	RadSol          12.075
 	LumBol          70.83464479398646 // 计算的值
