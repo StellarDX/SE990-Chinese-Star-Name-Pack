@@ -4,15 +4,15 @@ Remove "OMI UMa A" {ParentBody "Muscida"}
 Remove "OMI UMa B" {ParentBody "Muscida"}
 Star "OMI UMa A"
 {
-	DateUpdated     "2024-04-30"
+	DateUpdated     "2026-12-10"
 	ParentBody      "OMI UMa"
 	Class           "G5III:"
 	AbsMagn         -0.40
-	MassSol         3.09
-	RadSol          14
-	LumBol          138
+	MassSol         2.72
+	RadSol          13.84
+	LumBol          116
 	Teff            5242
-	FeH             -0.09
+	FeH             -0.16
 	Age             0.360
 
 	BinaryOrbit     
@@ -127,14 +127,14 @@ Remove "23 UMa A" {ParentBody "23 UMa"}
 Remove "23 UMa B" {ParentBody "23 UMa"}
 Star "23 UMa A"
 {
-	DateUpdated     "2024-04-30"
+	DateUpdated     "2026-12-10"
 	ParentBody      "GJ 3559"
-	Class           "F0V"
-	AbsMagn         1.79 // 计算的值
-	MassSol         1.862
-	RadSol          2.90
-	LumBol          14.8
-	Teff            6651
+	Class           "F0IV"
+	AbsMagn         1.77
+	MassSol         1.44
+	RadSol          2.84
+	LumBol          15.1
+	Teff            6748
 	FeH             0.17
 	Age             1.3
 
@@ -149,6 +149,11 @@ Star "23 UMa A"
 Star "AG+63 543/Gaia DR3 1064092479891020800/TIC 86336881/ADS 7402 B/CCDM J09315+6303B/CSI+63 845 1/GEN# +1.00081937B/IDS 09236+6330 B/PPM 17083/UBV 9041/2MASS J09312835+6303420/WDS J09315+6304B/** STF 1351B/UCAC4 766-042561/Gaia DR2 1064092479891020800"
 {
 	ParentBody      "GJ 3559"
-	Class           "G1.9?"
+	Class           "K0V"
+	MassSol         0.69
+	RadSol          0.68
+	LumBol          0.16
+	Teff            4436
+	FeH             0.06
 }
 

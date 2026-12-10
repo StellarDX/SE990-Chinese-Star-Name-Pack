@@ -2,7 +2,7 @@
 // Object types: Spectroscopic Binary,High Proper Motion Star,High Proper Motion Star,Double or Multiple Star,Near-IR Source (λ < 3 µm),Spectroscopic Binary,Star,Infra-Red Source,UV-emission Source 
 Star "DEL Aur A"
 {
-	DateUpdated     "2024-05-01"
+	DateUpdated     "2026-12-09"
 	ParentBody      "DEL Aur"
 	Class           "K0IIIb"
 	AbsMagn         0.56
@@ -18,7 +18,7 @@ Star "DEL Aur A"
 		PeriodDays      1283.4
 		Separation      0.2614
 		Eccentricity    0.231
-		Epoch           2452980
+		Epoch           2452980.5
 		ArgOfPericenter 20
 		MeanAnomaly     0
 	}
@@ -54,22 +54,22 @@ Barycenter "7 Cam AB"
 Barycenter "7 Cam A"
 {
 	ParentBody      "7 Cam AB"
-	BinaryOrbit // VB6_FMR2013a D_5AB Gr.5
+	BinaryOrbit // Rica Romero et al.2025
 	{
-		Period          2733
-		Separation      300.697399947362 // 2.820 asec
-		Eccentricity    0.436
-		Inclination     106.5
-		AscendingNode   150.2
-		Epoch           2472728.580927398055792
-		ArgOfPericenter 299.6
+		Period          824.3700
+		Separation      166.12996097292617 // 1.558 asec
+		Eccentricity    0.350
+		Inclination     106.2
+		AscendingNode   153.3
+		Epoch           2514775.2628510664
+		ArgOfPericenter 34.9
 		MeanAnomaly     0
 	}
 }
 
 Star "7 Cam A1"
 {
-	DateUpdated     "2024-05-01"
+	DateUpdated     "2026-12-09"
 	ParentBody      "7 Cam A"
 	Class           "A1V"
 	AbsMagn         -0.84
@@ -108,17 +108,18 @@ Star "7 Cam B"
 // Object types: Near-IR Source (λ < 3 µm),Mid-IR Source (3 to 30 µm),Double or Multiple Star,Star 
 Star "UCAC3 288-80042/Gaia DR3 261155903050067840/WISEA J045714.66+534454.9/TIC 453039705/ADS 3536 C/CCDM J04573+5345C/CSI+53 829 2/2MASS J04571467+5344546/WDS J04573+5345C/** STF 610C/PMSC 04493+5335C/UCAC4 719-036472/WISE J045714.64+534454.8/Gaia DR2 261155903050067840"
 {
-	DateUpdated     "2024-05-01"
+	DateUpdated     "2026-12-09"
 	ParentBody      "7 Cam"
 	Parallax        9.4387
 	AppMagn         11.3
 	Class           ""
-	AbsMagn         6.17 // 计算的值
-	MassKg          1.55834306824197e+30 // log(g) = 4.465 cm/s^2
-	RadSol          0.8582472 // Gaia DR3
-	LumBol          0.628730137573192 // 计算的值
+	AbsMagn         5.559560913383926 // +0.615
+	MassSol         0.875
+	RadSol          0.865 // Gaia DR4
+	LumBol          0.6312282811362375 // 计算的值
 	Teff            5548
-	FeH             -0.292
+	FeH             -0.077
+	Age             6.6834391756861460836257446738761 // log(Age) = 9.825
 }
 
 // Object * 9 Aur  ---  gamma Dor Variable  ---  OID=@283830   (@@787,0)  ---  coobox=3016 
@@ -133,6 +134,7 @@ Barycenter "9 Aur AB"
 	{
 		Period          68789
 		Separation      2442.30886599546 // 90.500 asec
+		PositionAngle   62
 	}
 }
 
@@ -143,6 +145,7 @@ Barycenter "9 Aur A/GJ 9174 A/GJ 9174/GJ 187.2 A/GJ 187.2/HIP 23783/Gaia DR3 265
 	{
 		Period          936.116
 		Separation      121.170904424326 // 4.490 asec
+		PositionAngle   68
 	}
 }
 
@@ -198,7 +201,7 @@ Barycenter "9 Aur C/GJ 9174 C/Gaia DR3 265724476942021248/WDS J05067+5136Ca/** K
 
 Star "9 Aur Ca"
 {
-	DateUpdated     "2024-05-01"
+	DateUpdated     "2026-12-09"
 	ParentBody      "9 Aur C"
 	Parallax        37.2115
 	AppMagn         9.49
@@ -213,6 +216,7 @@ Star "9 Aur Ca"
 	{
 		Period          477.264
 		Separation      61.7819565673457 // 2.299 asec
+		PositionAngle   262
 	}
 }
 

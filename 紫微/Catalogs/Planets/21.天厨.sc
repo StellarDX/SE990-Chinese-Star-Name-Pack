@@ -2,16 +2,16 @@
 // Object types: High Proper Motion Star,High Proper Motion Star,Double or Multiple Star,Near-IR Source (λ < 3 µm),Variable Star,Star,Infra-Red Source,UV-emission Source 
 Star "EPS Dra A"
 {
-	DateUpdated     "2024-05-01"
+	DateUpdated     "2026-12-09"
 	ParentBody      "EPS Dra"
 	Class           "G7IIIbFe-1"
 	AbsMagn         0.71
-	MassSol         2.7
-	RadSol          11.15
-	LumBol          69.6
-	Teff            4993
-	FeH             -0.31
-	Age             0.500
+	MassSol         1.20 // 1.76
+	RadSol          10.41
+	LumBol          63.1
+	Teff            4966
+	FeH             −0.30
+	Age             2.6
 
 	BinaryOrbit     
 	{
@@ -24,6 +24,8 @@ Star "EPS Dra B/Gaia DR3 2251191611957165440/TYC 4449-2651-1/CCDM J19482+7016B/6
 	ParentBody      "EPS Dra"
 	Parallax        21.3808
 	AppMagn         6.8
-	Class           "F5III"
-	AbsMagn         3.45 // 计算的值
+	Class           "F6V"
+	RadSol          1.16
+	LumBol          2.814
+	Teff            6936
 }

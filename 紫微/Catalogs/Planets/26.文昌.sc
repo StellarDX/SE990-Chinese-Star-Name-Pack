@@ -27,15 +27,11 @@ Star "UPS UMa A"
 // Object types: High Proper Motion Star,Near-IR Source (λ < 3 µm),Double or Multiple Star,Star 
 Star "UPS UMa B/Gaia DR3 1049765602862192768/TIC 331900369/2MASS J09505798+5902244/** STT 521B/WDS J09510+5902B/CCDM J09510+5902B/Gaia DR2 1049765602862192768"
 {
-	DateUpdated     "2024-05-02"
+	DateUpdated     "2026-12-10"
 	ParentBody      "HIP 48319"
 	Parallax        28.6474
 	Class           "M0"
-	MassKg          1.10485046189888e+30 // log(g) = 4.678 cm/s^2
-	RadSol          0.5655 // Gaia DR3
-	LumBol          0.0572184343192469 // 计算的值
-	Teff            3754
-	FeH             0.012
+	MassSol         0.44
 }
 
 // Object * phi UMa  ---  Double or Multiple Star  ---  OID=@537435   (@@2859,2)  ---  coobox=3516 
@@ -90,14 +86,14 @@ Barycenter "TET UMa A"
 
 Star "TET UMa Aa"
 {
-	DateUpdated     "2024-05-02"
+	DateUpdated     "2026-12-10"
 	ParentBody      "TET UMa A"
 	Class           "F7V"
 	AbsMagn         2.43
 	MassSol         1.41
-	RadSol          2.365
+	RadSol          2.41
 	LumBol          7.871
-	Teff            6300
+	Teff            6256
 	FeH             -0.18
 	Age             2.2
 

@@ -2,14 +2,14 @@
 // Object types: High Proper Motion Star,Near-IR Source (λ < 3 µm),Double or Multiple Star,Star,Infra-Red Source,UV-emission Source 
 Star "KSI Dra A"
 {
-	DateUpdated     "2024-05-01"
+	DateUpdated     "2026-12-09"
 	ParentBody      "KSI Dra"
 	Class           "K2III"
 	AbsMagn         1.06
 	MassSol         1.45
-	RadSol          12
-	LumBol          49
-	Teff            4445
+	RadSol          11.40
+	LumBol          47.30
+	Teff            4451
 	FeH             -0.09
 
 	BinaryOrbit     
@@ -47,21 +47,24 @@ Barycenter "天棓二/天棓增五/NU2 Dra/HIP 85829/Gaia DR3 142097254815073574
 	{
 		Period          43259
 		Separation      2076.63801201247 // 62.14 asec
+		PositionAngle   312
 	}
 }
 
 Star "NU2 Dra A"
 {
-	DateUpdated     "2024-05-01"
+	DateUpdated     "2026-12-09"
 	ParentBody      "NU2 Dra"
 	Parallax        33.4187
 	AppMagn         4.85 // Stellarium
-	Class           "kA4hF2VmF3"
+	Class           "A4IVm" // kA4hF2VmF3
 	AbsMagn         2.47 // 计算的值
-	MassSol         1.61
-	RadSol          1.812
-	LumBol          8.272286091756982 // 计算的值
-	Teff            7272
+	MassSol         1.85
+	RadSol          1.8
+	LumBol          8.1
+	Teff            7533
+	FeH             0.03
+	Age             1
 
 	BinaryOrbit // SB9_976 1992A&AS...93..545M
 	{
@@ -86,30 +89,29 @@ Star "NU2 Dra B"
 // Object types: Near-IR Source (λ < 3 µm),Mid-IR Source (3 to 30 µm),Double or Multiple Star,High Proper Motion Star,Star 
 Star "天棓增一/天棓增六/NU1 Dra/HIP 85819/Gaia DR3 1420972823029057408/WISEA J173210.76+551103.5/TIC 229686929/LSPM J1732+5511/ASCC 199001/USNO-B1.0 1451-00260067/24 Dra/ADS 10628 B/AG+55 1099/BD+55 1944/CCDM J17322+5511B/FK5 655/GC 23797/GCRV 10141/GEN# +1.00159541/GSC 03892-01620/HD 159541/HIC 85819/HR 6554/IDS 17302+5515 B/JP11 2867/N30 3908/PMC 90-93 464/PPM 36040/ROT 2466/SAO 30447/SKY# 31651/TYC 3892-1620-1/UBV 14976/UBV M 22277/YZ 55 9329/uvby98 100159541/2MASS J17321055+5511033/WDS J17322+5511B/** STF 4035B/Renson 44890/PMSC 17303+5514B/AKARI-IRC-V1 J1732107+551103/WISE J173210.72+551103.6/WEB 14483/Gaia DR2 1420972823028539008"
 {
-	DateUpdated     "2024-05-01"
+	DateUpdated     "2026-12-09"
 	ParentBody      "NU Dra"
 	Parallax        33.2097
 	AppMagn         4.85 // Stellarium
-	Class           "kA3hF0mF0(IV-V)"
+	Class           "A8Vm" // kA3hF0mF0(IV-V)
 	AbsMagn         2.46 // 计算的值
-	MassSol         1.85
-	Radius          1244652.87787194 // log(g) = 4.2 cm/s^2
-	LumBol          9.285772440458253 // 计算的值
-	Teff            7533
-	FeH             0.03
-	Age             0.013
+	MassSol         1.61
+	RadSol          1.812
+	LumBol          8.271334871332154 // 计算的值
+	Teff            7272
+	Age             1.2
 }
 
 // Object * bet Dra  ---  Star  ---  OID=@352495   (@@135149,0)  ---  coobox=1074 
 // Object types: Near-IR Source (λ < 3 µm),Double or Multiple Star,Star,Star,Infra-Red Source,UV-emission Source,X-ray Source 
 Star "BET Dra A"
 {
-	DateUpdated     "2024-05-01"
+	DateUpdated     "2026-12-09"
 	ParentBody      "BET Dra"
 	Class           "G2Ib-IIa"
 	AbsMagn         -2.457
 	MassSol         6.0
-	RadSol          40
+	RadSol          42.82
 	LumBol          996
 	Teff            5160
 	FeH             0.02
@@ -132,15 +134,16 @@ Star "BET Dra B"
 // Object types: Near-IR Source (λ < 3 µm),Double or Multiple Star,Star,Infra-Red Source,UV-emission Source 
 Star "GAM Dra A"
 {
-	DateUpdated     "2024-05-01"
+	DateUpdated     "2026-12-09"
 	ParentBody      "GAM Dra"
 	Class           "K5III"
 	AbsMagn         -1.93
-	MassSol         1.72
-	RadSol          48.15
-	LumBol          471
-	Teff            3930
-	FeH             -0.14
+	MassSol         2.14
+	RadSol          51.8
+	LumBol          598
+	Teff            3964
+	FeH             0.11
+	Age             1.3
 
 	BinaryOrbit     
 	{
@@ -186,14 +189,14 @@ Barycenter "IOT Her AB"
 
 Star "IOT Her A"
 {
-	DateUpdated     "2024-05-01"
+	DateUpdated     "2026-12-09"
 	ParentBody      "IOT Her AB"
 	Class           "B3IV"
 	AbsMagn         -1.97
-	MassSol         6.7
-	RadSol          5.29
+	MassSol         5.40
+	RadSol          4.74
 	LumBol          2489
-	Teff            18070
+	Teff            14346
 	FeH             -0.40
 	Age             0.0378
 
