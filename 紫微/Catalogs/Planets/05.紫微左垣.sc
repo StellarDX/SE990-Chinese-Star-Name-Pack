@@ -146,15 +146,16 @@ Star "ZET Dra A"
 	Teff            15000
 	FeH             -0.95
 
-	BinaryOrbit // 未知，程序生成
+	BinaryOrbit // Gaia DR4 Orbital/Elliptical
 	{
-		RefPlane        "Equator"
-		SemiMajorAxis   135.645195
-		Eccentricity    0.743862164
-		Inclination     1.67536557
-		AscendingNode   0
-		ArgOfPericenter 314.111709
-		MeanAnomaly     -1.3376494
+		PeriodDays      1625.71519597719
+		//SemiMajorAxis   1.9244812486608351 // 15.06368452576782 mas (A)
+		Eccentricity    0.8177296725877863
+		Inclination     99.53283599695564
+		AscendingNode   25.94981874598318
+		Epoch           2457816.56518985832686 // 2017.5 - 119.70668690897314 d
+		ArgOfPericenter 357.6214081343042
+		MeanAnomaly     0
 	}
 }
 

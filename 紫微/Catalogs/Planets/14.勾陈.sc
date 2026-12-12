@@ -150,20 +150,21 @@ Star "HD 217382 A"
 	FeH             -0.09
 	Age             2.9
 
-	BinaryOrbit // 系统生成
+	BinaryOrbit // Gaia DR4 OrbitalAlternative
 	{
-		RefPlane        "Equator"
-		SemiMajorAxis   5.40014419
-		Eccentricity    0.0930575733
-		Inclination     2.18876332
-		AscendingNode   0
-		ArgOfPericenter -62.3867352
-		MeanAnomaly     -126.464059
+		PeriodDays      21.29448 // 使用变星周期*2，Gaia测出的轨道周期是1.650156965593217但是按这个甜就黏在一起了
+		//SemiMajorAxis   0.021598186301604025 // 0.18880702501136204 mas (A)
+		Eccentricity    0
+		Inclination     92.62163227409751 // 食双星？
+		AscendingNode   175.89904224289944
+		Epoch           2457937.0252025495521209 // 2017.5 + 0.7533257822521209 d
+		ArgOfPericenter 69.26472977110124
+		MeanAnomaly     0
 	}
 }
 
 Star "HD 217382 B"
 {
 	ParentBody      "HD 217382"
-	Class           "A6.1?"
+	Class           "A2.1?"
 }
