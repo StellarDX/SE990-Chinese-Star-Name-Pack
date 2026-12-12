@@ -18,29 +18,29 @@ Barycenter "KAP Boo AB"
 Barycenter "KAP1 Boo/HIP 69481/Gaia DR3 1511793067598402688/TIC 310362805/SBC9 807/17 Boo B/ADS 9173 B/AG+52 974/BD+52 1782B/CCDM J14135+5147B/CSI+52 1782 2/GC 19204/GCRV 8325/GEN# +1.00124674/GSC 03471-01251/HD 124674/HIC 69481/HR 5328/PPM 34402/ROT 2038/SAO 29045/TYC 3471-1251-1/UBV 12534/UBV M 20055/YZ 52 4464/WDS J14135+5147B/** STF 1821B/2MASS J14132780+5147162/PMSC 14099+5215B/PMSC 14099+5215Bab/uvby98 100124674/WEB 12107/Gaia DR2 1511793067598402688"
 {
 	ParentBody      "KAP Boo AB"
-	BinaryOrbit // VB6_Izm2019  STF1821AB Gr.5
+	BinaryOrbit // 2023PPulO.229...24K
 	{
-		Period          10141.5547
-		Separation      1426.54967978202 // 30.240 asec
-		Eccentricity    0.687
-		Inclination     93.3
-		AscendingNode   51.2
-		Epoch           2781007.606386513449252
-		ArgOfPericenter 242.0
+		Period          6306
+		Separation      523.6343050599401 // 11.10 asec
+		Eccentricity    0.44
+		Inclination     99.2
+		AscendingNode   234.1
+		Epoch           4100613.060894315
+		ArgOfPericenter 28.0
 		MeanAnomaly     0
 	}
 }
 
 Star "KAP1 Boo A"
 {
-	DateUpdated     "2024-05-04"
+	DateUpdated     "2026-12-11"
 	ParentBody      "KAP1 Boo"
 	Class           "F2V"
-	AbsMagn         3.34
+	AbsMagn         3.29
 	MassSol         1.40
 	RadSol          1.43
 	LumBol          3.801
-	Teff            6699
+	Teff            6744
 	FeH             -0.09
 	Age             0.900
 
@@ -61,7 +61,7 @@ Star "KAP1 Boo B"
 {
 	ParentBody      "KAP1 Boo"
 	Class           ""
-	MassSol         0.53
+	MassSol         0.48
 }
 
 // Object * kap02 Boo  ---  delta Sct Variable  ---  OID=@517287   (@@8914,1)  ---  coobox=1471 
@@ -121,13 +121,13 @@ Remove "Asellus Secondus A" {ParentBody "Asellus Secondus"}
 Remove "Asellus Secondus B" {ParentBody "Asellus Secondus"}
 Star "IOT Boo A"
 {
-	DateUpdated     "2024-05-04"
+	DateUpdated     "2026-12-11"
 	ParentBody      "HIP 69713"
 	Class           "A7V"
 	AbsMagn         2.38
-	MassSol         1.81
-	RadSol          1.7
-	LumBol          8.8
+	MassSol         1.650
+	RadSol          1.715
+	LumBol          8.90
 	Teff            7764
 	FeH             0.19
 	Age             0.785
@@ -142,13 +142,13 @@ Star "IOT Boo A"
 // Object types: Near-IR Source (λ < 3 µm),Double or Multiple Star,High Proper Motion Star,Star 
 Star "HD 234121/GJ 9474 B/Gaia DR3 1511727371779512704/TIC 310381208/LSPM J1416+5122N/ASCC 259623/USNO-B1.0 1413-00248009/ADS 9198 B/AG+51 976/BD+52 1785/CCDM J14162+5122B/GC 19271/GEN# +1.00234121/GEN# +1.00125161B/GEN# +1.20125161/GSC 03478-00418/IDS 14126+5150 B/NLTT 36814/PPM 34433/SAO 29073/TYC 3478-418-1/UBV 12564/UBV M 27793/YZ 51 4481/2MASS J14161217+5122346/[ZEH2003] RX J1416.1+5122 2/WDS J14162+5122B/** STF 4026B/Gaia DR1 1511727367481993984/uvby98 100234121/Gaia DR2 1511727371778725504"
 {
-	DateUpdated     "2024-05-04"
+	DateUpdated     "2026-12-11"
 	ParentBody      "HIP 69713"
 	Parallax        34.0298
 	Class           "K1V"
-	MassSol         0.8
-	RadSol          0.8
-	LumBol          0.4
+	MassSol         0.807
+	RadSol          0.824
+	LumBol          0.411
 	Teff            5090
 }
 
@@ -158,16 +158,16 @@ Remove "Asellus Primus A" {ParentBody "Asellus Primus"}
 Remove "TET Boo B" {ParentBody "Asellus Primus"}
 Star "TET Boo A"
 {
-	DateUpdated     "2024-05-04"
+	DateUpdated     "2026-12-11"
 	ParentBody      "TET Boo"
 	Class           "F7V"
 	AbsMagn         3.25
-	MassSol         1.24
-	RadSol          1.733
-	LumBol          4.131
-	Teff            6294
+	MassSol         1.232
+	RadSol          1.726
+	LumBol          4.205
+	Teff            6292
 	FeH             0.03
-	Age             3.83
+	Age             3.1 // 3.83
 
 	BinaryOrbit     
 	{
@@ -179,11 +179,15 @@ Star "TET Boo A"
 // Object types: High Proper Motion Star,High Proper Motion Star,Near-IR Source (λ < 3 µm),Double or Multiple Star,High Proper Motion Star,Mid-IR Source (3 to 30 µm),Star,Star 
 Star "TET Boo B"
 {
-	DateUpdated     "2024-05-04"
+	DateUpdated     "2026-12-11"
 	ParentBody      "TET Boo"
 	Parallax        68.8121
 	AppMagn         11.458
 	Class           "M2.5V"
 	AbsMagn         10.64 // 计算的值
-	MassSol         0.21
+	MassSol         0.4 // 0.48
+	RadSol          0.4013
+	LumBol          0.022
+	Teff            3521
+	FeH             -0.07
 }

@@ -45,7 +45,7 @@ Star "天理二/HD 99283/HIP 55797/Gaia DR3 844058831415683712/TIC 341687229/AG+
 Remove "HIP 58181"
 Star "天理三/66 UMa/HIP 58181/AP J11555839+5635546/Gaia DR3 842067272260382336/TIC 284627497/AG+56 864/BD+57 1343/DO 33866/FK5 2953/GC 16315/GCRV 7196/GEN# +1.00103605/GSC 03836-01020/HD 103605/HIC 58181/HR 4566/IRAS 11533+5652/PPM 33308/SAO 28191/SKY# 22474/TYC 3836-1020-1/UBV M 17514/YZ 56 6951/[AKS95] 556/[B10] 3125/2MASS J11555839+5635546/WEB 10413/Gaia DR2 842067272260382336"
 {
-	DateUpdated     "2024-05-03"
+	DateUpdated     "2026-12-11"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              11 55 58.41714732
 	Dec             56 35 54.807896544
@@ -53,12 +53,13 @@ Star "天理三/66 UMa/HIP 58181/AP J11555839+5635546/Gaia DR3 84206727226038233
 	AppMagn         5.824
 	Class           "K1III"
 	// Measures     
-	AbsMagn         0.966 // 计算的值
-	MassSol         1.65966298494206 // log(g) = 2.61 cm/s^2
-	RadSol          10.5694 // Gaia DR3
-	LumBol          51.4946049014618 // 计算的值
-	Teff            4756
-	FeH             -0.062
+	AbsMagn         0.8285631652386443 // +0.1375
+	MassSol         1.885
+	RadSol          10 // 9.99 - 10.01
+	LumBol          48.46069623851203 // 计算的值
+	Teff            4816 // Gaia DR4
+	FeH             0.199
+	Age             1.7080477200597080695667646820977 // log(Age) = 9.2325
 }
 
 // Object HD 103736  ---  High Proper Motion Star  ---  OID=@503450   (@@5324,1)  ---  coobox=3344 
