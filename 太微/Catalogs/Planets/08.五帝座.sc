@@ -2,20 +2,27 @@
 // Object types: Spectroscopic Binary,High Proper Motion Star,Near-IR Source (λ < 3 µm),Star,UV-emission Source,X-ray Source 
 Star "HD 102660 A"
 {
-	DateUpdated     "2024-05-05"
+	DateUpdated     "2026-12-12"
 	ParentBody      "HD 102660"
 	Class           "A2.5hF1mF3"
-	AbsMagn         2.07 // 计算的值
+	AbsMagn         2.0725255493606265 // -0.001
+	MassSol         1.815
+	RadSol          1.9475
+	LumBol          10.689879309301114 // 计算的值
+	Teff            7479 // Gaia DR4
+	FeH             0.416
+	Age             0.616595001861481 // log(Age) = 8.79
 
-	BinaryOrbit // 系统生成
+	BinaryOrbit // Gaia DR4 OrbitalAlternative
 	{
-		RefPlane        "Equator"
-		SemiMajorAxis   2.03568999
-		Eccentricity    0.429498592
-		Inclination     0.640784979
-		AscendingNode   0
-		ArgOfPericenter 35.0614471
-		MeanAnomaly     -70.0370916
+		PeriodDays      2.7818466292894146
+		//SemiMajorAxis   0.017148709097095725 // 0.276526363932488 mas (A)
+		Eccentricity    0.37272364339758124
+		Inclination     49.62659185870278
+		AscendingNode   125.35339504439918
+		Epoch           2457936.4602832184189367 // 2017.5 + 0.1884064511189367 d
+		ArgOfPericenter 273.2260846421213
+		MeanAnomaly     0
 	}
 }
 
@@ -66,20 +73,27 @@ Star "UCAC2 36827134/Gaia DR3 3923928167970730240/WISEA J114515.24+141735.4/TIC 
 // Object types: Spectroscopic Binary,Near-IR Source (λ < 3 µm),Double or Multiple Star,Star,UV-emission Source 
 Star "95 Leo A"
 {
-	DateUpdated     "2024-05-05"
+	DateUpdated     "2026-12-12"
 	ParentBody      "95 Leo"
 	Class           "A3V"
-	AbsMagn         -0.03 // 计算的值
+	AbsMagn         -0.12928300082366126 // -0.0995
+	MassSol         2.525
+	RadSol          5.05
+	LumBol          89.11992225090657 // 计算的值
+	Teff            7892 // Gaia DR4
+	FeH             0.123
+	Age             0.6382634861905483 // log(Age) = 8.805
 
-	BinaryOrbit // 系统生成
+	BinaryOrbit // Gaia DR4 Orbital-Elliptical
 	{
-		RefPlane        "Equator"
-		SemiMajorAxis   1.32924311
-		Eccentricity    0.511006513
-		Inclination     -2.23499584
-		AscendingNode   0
-		ArgOfPericenter -154.823358
-		MeanAnomaly     -76.9940012
+		PeriodDays      851.6592052093065
+		//SemiMajorAxis   0.23779974060001594 // 1.8443985680677837 mas (A)
+		Eccentricity    0.2552571859677811
+		Inclination     112.35945548581499
+		AscendingNode   43.10958719219462
+		Epoch           2458010.98170501139884 // 2017.5 + 74.70982824409884 d
+		ArgOfPericenter 143.00075132975851
+		MeanAnomaly     0
 	}
 }
 
@@ -93,15 +107,16 @@ Star "95 Leo B"
 // Object types: High Proper Motion Star,Near-IR Source (λ < 3 µm),Double or Multiple Star,Star 
 Star "HD 102910 A"
 {
-	DateUpdated     "2024-05-05"
+	DateUpdated     "2026-12-12"
 	ParentBody      "HD 102910"
 	Class           "A5m"
-	AbsMagn         2.64 // 计算的值
-	MassKg          2.59191090395052e+30 // log(g) = 4.131 cm/s^2
-	RadSol          1.625889 // Gaia DR3
-	LumBol          6.86030021320626 // 计算的值
-	Teff            7326
-	FeH             -0.518
+	AbsMagn         2.6434382219513357 // +250E-6
+	MassSol         1.59
+	RadSol          1.5125
+	LumBol          6.614883001806993 // 计算的值
+	Teff            7527 // Gaia DR4
+	FeH             0.093
+	Age             0.31622776601683794 // log(Age) = 8.5
 
 	BinaryOrbit     
 	{
@@ -111,9 +126,16 @@ Star "HD 102910 A"
 
 // Object HD 102910B  ---  High Proper Motion Star  ---  OID=@1864310   (@@38322,8)  ---  coobox=13182 
 // Object types: High Proper Motion Star,Mid-IR Source (3 to 30 µm),Near-IR Source (λ < 3 µm),Double or Multiple Star,Star 
-Star "HD 102910 B/WISE J115055.09+121630.2/2MASS J11505520+1216299/UCAC4 512-051062/Gaia DR3 3919663883921160192/ADS 8320 B/CCDM J11509+1217B/CSI+13 2465 2/GEN# +1.00102910B/IDS 11458+1250 B/UBV 10661/WDS J11509+1217B/** HJ 1201B"
+Star "HD 102910B/WISE J115055.09+121630.2/2MASS J11505520+1216299/UCAC4 512-051062/Gaia DR3 3919663883921160192/ADS 8320 B/CCDM J11509+1217B/CSI+13 2465 2/GEN# +1.00102910B/IDS 11458+1250 B/UBV 10661/WDS J11509+1217B/** HJ 1201B"
 {
 	ParentBody      "HD 102910"
 	Parallax        18.0466
-	Class           "M0.8?"
+	Class           ""
+	//AbsMagn          // +0.575
+	MassSol         0.6975
+	RadSol          0.661
+	LumBol          0.14406609024100972 // 计算的值
+	Teff            4374 // Gaia DR4
+	FeH             0.090
+	Age             4.4668359215096345 // log(Age) = 9.65
 }

@@ -280,19 +280,23 @@ Star "26 Com B"
 
 // Object * 2 Com A  ---  Star  ---  OID=@5475388   (@@-1,255)  ---  coobox=13824 
 // Object types: Near-IR Source (λ < 3 µm),Double or Multiple Star,Star 
-Star "2 Com A"
+Star "TIC 157016177/Gaia DR3 3999857073730936448/WDS J12043+2128A/BD+22 2437A/HD 104827A/ADS 8406 A/Renson 30350/TYC 1444-2568-1/2 Com A/Gaia DR2 3999857073730936448/2MASS J12041660+2127329"
 {
-	DateUpdated     "2024-05-06"
-	ParentBody      "2 Com"
+	DateUpdated     "2026-12-12"
+	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
+	RA              12 4 16.5985593024
+	Dec             21 27 32.941945692
 	Parallax        9.6109
 	AppMagn         6.15
+	ParentBody      "2 Com"
 	Class           "F0IV-V"
-	AbsMagn         1.06 // 计算的值
-	MassKg          3.30502793109547e+30 // log(g) = 3.633 cm/s^2
-	RadSol          3.25738 // Gaia DR3
-	LumBol          29.84525660893 // 计算的值
-	Teff            7475
-	FeH             -0.669
+	AbsMagn         0.9688202925217719 // -0.095
+	MassSol         1.7275
+	RadSol          3.1175
+	LumBol          25.83013120110306 // 计算的值
+	Teff            7370 // Gaia DR4
+	FeH             -0.255
+	Age             1.5240527537972908 // log(Age) = 9.183
 
 	BinaryOrbit     
 	{
@@ -302,8 +306,21 @@ Star "2 Com A"
 
 // Object * 2 Com B  ---  Star  ---  OID=@11606348   (@@-1,255)  ---  coobox=13824 
 // Object types: Near-IR Source (λ < 3 µm),Double or Multiple Star,Star 
-Star "2 Com B"
+Star "TIC 157016175/Gaia DR3 3999857073730936192/TYC 1444-2569-1/ADS 8406 B/BD+22 2437B/CSI+22 2437 3/GCRV 7243/HD 104827B/IDS 11592+2201 B/WDS J12043+2128B/2 Com B/WEB 10486/Gaia DR2 3999857073730936192/2MASS J12041640+2127312"
 {
+	DateUpdated     "2026-12-12"
+	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
+	RA              12 4 16.3778358528
+	Dec             21 27 30.8579112
+	Parallax        9.6205
+	AppMagn         7.44
 	ParentBody      "2 Com"
-	Class           "A8.3?"
+	Class           ""
+	AbsMagn         2.256488219647501 // -0.0995
+	MassSol         1.101
+	RadSol          1.8425
+	LumBol          7.558952010735911 // 计算的值
+	Teff            7051 // Gaia DR4
+	FeH             -0.995
+	Age             4.050419451364931 // log(Age) = 9.6075
 }

@@ -36,7 +36,7 @@ Star "五诸侯二(太微垣)/36 Com/HIP 63355/Gaia DR3 3937690377059272704/TIC 
 Remove "27 Com"
 Star "五诸侯三(太微垣)/27 Com/HIP 62356/AP J12463876+1634396/Gaia DR3 3934385451263677568/TIC 92042717/AG+16 1294/BD+17 2533/GC 17363/GCRV 7657/GEN# +1.00111067/GSC 01446-02471/HD 111067/HIC 62356/HR 4851/IRAS 12441+1650/IRC +20247/PPM 129321/ROT 1885/SAO 100252/SKY# 23793/TYC 1446-2471-1/UBV 11476/UBV M 18616/YZ 16 4749/2MASS J12463876+1634396/WEB 11075/Gaia DR2 3934385451263677568"
 {
-	DateUpdated     "2024-05-05"
+	DateUpdated     "2026-12-12"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              12 46 38.7618429528
 	Dec             16 34 39.67612248
@@ -44,7 +44,13 @@ Star "五诸侯三(太微垣)/27 Com/HIP 62356/AP J12463876+1634396/Gaia DR3 393
 	AppMagn         5.12
 	Class           "K4III"
 	// Measures     
-	AbsMagn         0.26 // 计算的值
+	AbsMagn         0.01027444100831676 // +0.255
+	MassSol         1.375
+	RadSol          20.25
+	LumBol          136.6999327315215 // 计算的值
+	Teff            4386 // Gaia DR4
+	FeH             0.042
+	Age             3.7583740428844416737771095915031 // log(Age) = 9.575
 }
 
 // Object * 6 Com  ---  High Proper Motion Star  ---  OID=@1910080   (@@39560,4)  ---  coobox=13862 
@@ -52,7 +58,7 @@ Star "五诸侯三(太微垣)/27 Com/HIP 62356/AP J12463876+1634396/Gaia DR3 393
 Remove "6 Com"
 Star "五诸侯五(太微垣)/6 Com/HIP 59819/Gaia DR3 3921394442208127232/TIC 335868522/PLX 2826/AG+15 1292/BD+15 2436/BSD 80-502/FAUST 3057/FK5 2981/GC 16747/GCRV 7341/GEN# +1.00106661/GPM 184.000974+14.899144/GPM1 501/GSC 00879-00919/HD 106661/HIC 59819/HR 4663/IRAS F12134+1510/PPM 128901/ROT 1797/SAO 100012/SKY# 22997/TD1 16161/TYC 879-919-1/UBV 11012/UBV M 17976/YZ 15 4631/uvby98 100106661/2MASS J12160018+1453566/PLX 2826.00/Renson 30870/WEB 10627/Gaia DR2 3921394442208127232"
 {
-	DateUpdated     "2024-05-05"
+	DateUpdated     "2026-12-12"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              12 16 0.186567564
 	Dec             14 53 56.644424376
@@ -60,10 +66,11 @@ Star "五诸侯五(太微垣)/6 Com/HIP 59819/Gaia DR3 3921394442208127232/TIC 3
 	AppMagn         5.09
 	Class           "A3V"
 	// Measures     
-	AbsMagn         1.02 // 计算的值
-	MassSol         1.68914343356744 // log(g) = 3.84 cm/s^2
-	RadSol          2.58746 // Gaia DR3
-	LumBol          33.7367848420586 // 计算的值
-	Teff            8648
-	FeH             -0.871
+	AbsMagn         1.0168382542329417 // +0.001
+	MassSol         2.3775
+	RadSol          2.295
+	LumBol          31.491288662819592 // 计算的值
+	Teff            9026 // Gaia DR4
+	FeH             0.549
+	Age             0.23713737056616552616517527574789 // log(Age) = 8.375
 }

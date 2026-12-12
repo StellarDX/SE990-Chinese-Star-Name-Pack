@@ -4,14 +4,15 @@ Remove "PI Vir A" {ParentBody "PI Vir"}
 Remove "PI Vir B" {ParentBody "PI Vir"}
 Star "PI Vir A"
 {
-	DateUpdated     "2024-05-05"
+	DateUpdated     "2026-12-12"
 	ParentBody      "HIP 58590"
 	Class           "A5V"
 	AbsMagn         -0.70
-	MassSol         2.2
-	RadSol          1.5
-	LumBol          8.303021153098998 // 计算的值
+	MassSol         2.0
+	RadSol          4.1
+	LumBol          68
 	Teff            8000
+	Age             0.618
 
 	BinaryOrbit     
 	{
@@ -36,26 +37,27 @@ Star "PI Vir B"
 // Object types: Spectroscopic Binary,Near-IR Source (λ < 3 µm),High Proper Motion Star,Chemically Peculiar Star,Star,Infra-Red Source,UV-emission Source 
 Star "OMI Vir A"
 {
-	DateUpdated     "2024-05-05"
+	DateUpdated     "2026-12-12"
 	ParentBody      "OMI Vir"
 	Class           "G8IIICN0.5CH1Ba1"
 	AbsMagn         0.52
-	MassSol         2.17
-	RadSol          9.62
+	MassSol         2.7
+	RadSol          11.2
 	LumBol          57
 	Teff            5107
 	FeH             -0.30
 	Age             0.88
 
-	BinaryOrbit // 系统生成
+	BinaryOrbit
 	{
-		RefPlane        "Equator"
-		SemiMajorAxis   0.460568434
-		Eccentricity    0
-		Inclination     -2.12329054
-		AscendingNode   0
-		ArgOfPericenter 17.1718913
-		MeanAnomaly     169.065488
+		Period          50.70
+		SemiMajorAxis   21.1
+		Eccentricity    0.12
+		Inclination     147.8
+		AscendingNode   34
+		Epoch           2460663
+		ArgOfPericenter 0
+		MeanAnomaly     0
 	}
 }
 
