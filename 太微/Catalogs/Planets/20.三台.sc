@@ -25,14 +25,15 @@ Barycenter "IOT UMa A/GJ 331.0/GJ 331 A/Gaia DR3 1014058103758571520/BD+48 1707A
 
 Star "IOT UMa Aa"
 {
-	DateUpdated     "2024-05-07"
+	DateUpdated     "2026-12-16"
 	ParentBody      "IOT UMa A"
 	Class           "A7V(n)"
 	AbsMagn         2.31
 	MassSol         1.7
-	Radius          1381530.56964838 // 计算的值
-	LumBol          9.87
-	Teff            7260
+	RadSol          1.67
+	LumBol          8.98
+	Teff            8242
+	FeH             0.01
 	Age             0.620
 
 	BinaryOrbit // SB9_543 1965ApJS...11..429A
@@ -51,21 +52,23 @@ Star "IOT UMa Ab"
 {
 	ParentBody      "IOT UMa A"
 	Class           "WD?"
+	MassSol         1
 }
 
 // Object NAME * iot UMa BC  ---  Double or Multiple Star  ---  OID=@539624   (@@1596,0)  ---  coobox=3903 
 // Object types: High Proper Motion Star,Double or Multiple Star,Star 
-Barycenter "IOT UMa BC"
+Barycenter "GJ 331 C/ADS 7114 BC/GCRV 5901/LFT 621/LHS 2083/LTT 12348/WDS J08592+4803BC/** HU 628/** HJ 2477BC/IOT UMa BC/GJ 331 B/[RHG95] 1402/WEB 8479/IDS 08524+4826 BC/CCDM J08592+4803BC/[RHG95] 1403/NLTT 20649/LSPM J0859+4802B"
 {
 	ParentBody      "IOT UMa"
 }
 
 Star "IOT UMa B"
 {
-	DateUpdated     "2024-05-07"
+	DateUpdated     "2026-12-16"
 	ParentBody      "IOT UMa BC"
 	Class           "M3V"
 	MassSol         0.35 
+	RadSol          0.46
 
 	BinaryOrbit // VB6_DRs2012 HU_628BC Gr.3
 	{
@@ -82,10 +85,11 @@ Star "IOT UMa B"
 
 Star "IOT UMa C"
 {
-	DateUpdated     "2024-05-07"
+	DateUpdated     "2026-12-16"
 	ParentBody      "IOT UMa BC"
 	Class           "M4V"
 	MassSol         0.30
+	RadSol          0.43
 }
 
 // Object * kap UMa  ---  Double or Multiple Star  ---  OID=@539658   (@@1598,13)  ---  coobox=3903 
@@ -129,7 +133,7 @@ Remove "Tania Australis A" {ParentBody "Tania Australis"}
 Remove "Tania Australis B" {ParentBody "Tania Australis"}
 Star "MU UMa A"
 {
-	DateUpdated     "2024-05-07"
+	DateUpdated     "2026-12-16"
 	ParentBody      "MU UMa"
 	Class           "M0III"
 	AbsMagn         -1.11
@@ -142,7 +146,7 @@ Star "MU UMa A"
 	BinaryOrbit     
 	{
 		PeriodDays      230.089
-		//Separation      0.2 // 粘一块了
+		//Separation      0.15731486007405032 // 0.0028 asec
 		Eccentricity    0.061
 		Inclination     13.6
 		Epoch           2425577.030
@@ -155,7 +159,7 @@ Star "MU UMa B"
 {
 	ParentBody      "MU UMa"
 	Class           ""
-	MassSol         2.7 // 官方星表说双星总质量是9太阳质量，存疑
+	MassSol         0.96
 }
 
 // Object * nu. UMa  ---  Star  ---  OID=@1800838   (@@37379,1)  ---  coobox=12736 
@@ -199,10 +203,10 @@ Barycenter "KSI UMa A/GJ 423 C/GJ 423 A/Gaia DR3 756853643638639104/WDS J11182+3
 
 Star "KSI UMa Aa"
 {
-	DateUpdated     "2024-05-07"
+	DateUpdated     "2026-12-16"
 	ParentBody      "KSI UMa A"
 	Class           "F8.5:V"
-	AbsMagn         4.06 // 计算的值
+	AbsMagn         4.66
 	MassSol         0.97
 	RadSol          1.02
 	LumBol          1.21
@@ -241,12 +245,12 @@ Barycenter "KSI UMa B/GJ 423 D/GJ 423 B/Gaia DR3 756853643637996160/CABS 92/53 U
 
 Star "KSI UMa Ba"
 {
-	DateUpdated     "2024-05-07"
+	DateUpdated     "2026-12-16"
 	ParentBody      "KSI UMa B"
 	Parallax        114.4867
 	AppMagn         4.77
 	Class           "G2V"
-	AbsMagn         5.06 // 计算的值
+	AbsMagn         5.16
 	MassSol         0.86
 	RadSol          0.92
 	LumBol          0.79

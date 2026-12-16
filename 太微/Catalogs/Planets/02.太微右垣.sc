@@ -118,7 +118,7 @@ Star "IOT Leo Ca"
 	BinaryOrbit // Gaia DR4 OrbitalAlternativeAcceleration
 	{
 		PeriodDays      2379.939355775435
-		//SemiMajorAxis   0.11254067681761677 // 4.753718188776133 mas (A)
+		Separation      3.390465155331177 // 4.753718188776133 mas (A)
 		Eccentricity    0.0889125572308515
 		Inclination     110.02813431940761
 		AscendingNode   15.473936692157292
@@ -131,5 +131,6 @@ Star "IOT Leo Ca"
 Star "IOT Leo Cb"
 {
 	ParentBody      "IOT Leo C"
-	Class           "M2.7?"
+	Class           ""
+	MassSol         0.030470455109730708 // 根据主星轨道计算
 }

@@ -16,6 +16,7 @@ Star "17 Com A"
 
 // Object HD 108651  ---  Spectroscopic Binary  ---  OID=@1930006   (@@40025,3)  ---  coobox=13491 
 // Object types: Spectroscopic Binary,Chemically Peculiar Star,Spectroscopic Binary,Mid-IR Source (3 to 30 µm),Near-IR Source (λ < 3 µm),Double or Multiple Star,Star,Optical Source 
+// NoirLab: https://www.ctio.noirlab.edu/~atokovin/stars/stars.php?cat=HD&number=108651
 Barycenter "HD 108651/LAMOST J122844.57+255405.8/HIP 60891/AP J12284457+2553575/Gaia DR3 3960724286666918016/WISEA J122844.54+255357.1/TIC 393808110/Cl* Melotte 111 AV 1808/Cl* Melotte 111 BOU 14/SBC9 727/AG+26 1276/BD+26 2353/GC 17007/GCRV 7502/GSC 01989-03208/HIC 60891/HR 4751/JP11 5070/PPM 101925/ROT 3938/SAO 82328/SBC7 464/SKY# 23342/TYC 1989-3208-1/UBV 11212/UBV M 41711/YZ 26 6132/[SS59] I 289/2MASS J12284457+2553575/Cl Melotte 111 145/Renson 31540/WEB 10836/Gaia DR2 3960724286666918016/** BU 1080B/IDS 12239+2628 B/ADS 8568 B/CCDM J12289+2554B/GEN# +5.21110145/WDS J12289+2555B/WISE J122844.56+255357.3/17 Com B"
 {
 	ParentBody      "17 Com"
@@ -32,27 +33,32 @@ Barycenter "HD 108651 A"
 	ParentBody      "HD 108651"
 	BinaryOrbit     
 	{
+		Period          687.903
 		Separation      112.341935174147 // 1.57 asec
+		PositionAngle   175
 	}
 }
 
 Star "HD 108651 Aa"
 {
-	DateUpdated     "2024-05-06"
+	DateUpdated     "2026-12-15"
 	ParentBody      "HD 108651 A"
 	Class           "kA2hA9VmF0"
 	AbsMagn         2.46
 	MassSol         1.74
-	Radius          1088270.8777541 // log(g) = 4.29 cm/s^2
-	LumBol          9.340868213514824 // 计算的值
+	RadSol          1.7
+	LumBol          8.9
 	Teff            8068
 
-	BinaryOrbit     
+	BinaryOrbit // Gaia DR3 SB1
 	{
-		PeriodDays      68.290
-		Eccentricity    0.296
-		Epoch           2448313.4
-		ArgOfPericenter 80.7
+		PeriodDays      68.2893
+		Separation      0.42087529136632534 // 5.471 mas
+		Eccentricity    0.281
+		Inclination     0.0
+		AscendingNode   0.0
+		Epoch           2457395.663
+		ArgOfPericenter 85.0
 		MeanAnomaly     0
 	}
 }
@@ -68,67 +74,75 @@ Star "HD 108651 Ab"
 // Object types: Double or Multiple Star,Star 
 Star "HD 108651 B"
 {
-	DateUpdated     "2024-05-06"
+	DateUpdated     "2026-12-15"
 	ParentBody      "HD 108651"
 	Parallax        13.5493
 	Class           ""
-	MassSol         0.59
+	MassSol         0.61
+	RadSol          0.62
+	LumBol          0.101
+	Teff            4107
 }
 
 // Object * 13 Com  ---  alpha2 CVn Variable  ---  OID=@1929880   (@@39522,0)  ---  coobox=13490 
 // Object types: alpha2 CVn Variable,Near-IR Source (λ < 3 µm),Variable Star,Star,UV-emission Source 
 Star "13 Com A"
 {
-	DateUpdated     "2024-05-06"
+	DateUpdated     "2026-12-15"
 	ParentBody      "13 Com"
 	Class           "A3V"
 	AbsMagn         0.38
 	MassSol         2.83
-	Radius          2312048.19733782 // 计算的值
-	LumBol          60.93
+	RadSol          3.37
+	LumBol          55
 	Teff            8846
 	FeH             0.24
+	RotationPeriod  708
 	Age             0.429
 
-	BinaryOrbit // 系统生成
+	BinaryOrbit
 	{
-		RefPlane        "Equator"
-		SemiMajorAxis   108.738032
-		Eccentricity    0.623467903
-		Inclination     0.1779356
-		AscendingNode   0
-		ArgOfPericenter 160.561888
-		MeanAnomaly     -179.196158
+		Period          27.25
+		Separation      15.27156434718511 // 0.170 asec
+		Eccentricity    0.868
+		Inclination     32.3
+		AscendingNode   164.0
+		Epoch           2458045.844536402
+		ArgOfPericenter 95.1
+		MeanAnomaly     0
 	}
 }
 
 Star "13 Com B"
 {
 	ParentBody      "13 Com"
-	Class           "A7.4?"
+	Class           ""
+	MassSol         1.9666529562539319 // 根据主星轨道计算
 }
 
 // Object * 12 Com  ---  Spectroscopic Binary  ---  OID=@1931055   (@@108913,7)  ---  coobox=13490 
 // Object types: Variable Star,Near-IR Source (λ < 3 µm),Spectroscopic Binary,Double or Multiple Star,Star,Star,UV-emission Source,X-ray Source 
 Star "12 Com A"
 {
-	DateUpdated     "2024-05-06"
+	DateUpdated     "2026-12-15"
 	ParentBody      "12 Com"
 	Class           "F6III"
 	AbsMagn         0.55
-	MassSol         2.6
-	RadSol          8.9
+	MassSol         2.64
+	RadSol          8.36
 	LumBol          56.2
 	Teff            5300
-	Age             0.670
+	Age             0.533
 
 	BinaryOrbit     
 	{
-		PeriodDays      396.54
-		Eccentricity    0.566
-		Inclination     66
-		Epoch           2444502.4
-		ArgOfPericenter 275.5
+		PeriodDays      396.4473
+		Separation      1.7698232422129958 // 20.3358 mas
+		Eccentricity    0.599483
+		Inclination     64.8556
+		AscendingNode   118.618
+		Epoch           2446877.648
+		ArgOfPericenter 100.162
 		MeanAnomaly     0
 	}
 }
@@ -145,52 +159,20 @@ Star "12 Com B"
 	Teff            8500
 }
 
-// Object * 21 Com  ---  alpha2 CVn Variable  ---  OID=@1931413   (@@40067,0)  ---  coobox=13497 
-// Object types: delta Sct Variable,alpha2 CVn Variable,Eclipsing Binary,Near-IR Source (λ < 3 µm),Spectroscopic Binary,Variable Star,Star,UV-emission Source 
-Star "21 Com A"
-{
-	DateUpdated     "2024-05-06"
-	ParentBody      "21 Com"
-	Class           "A2Vp"
-	AbsMagn         0.66
-	MassSol         2.29
-	RadSol          2.6
-	LumBol          38.2
-	Teff            8900
-	RotationPeriod  49.25256
-	Age             0.400 // 0.800
-
-	BinaryOrbit // 系统生成
-	{
-		RefPlane        "Equator"
-		SemiMajorAxis   0.950053416
-		Eccentricity    0.280115242
-		Inclination     -1.9105444
-		AscendingNode   0
-		ArgOfPericenter 119.571042
-		MeanAnomaly     -69.9535576
-	}
-}
-
-Star "21 Com B(?)" // 存疑
-{
-	ParentBody      "21 Com"
-	Class           "A7.6?"
-}
-
 // Object * 18 Com  ---  Star  ---  OID=@1931354   (@@40061,4)  ---  coobox=13497 
 // Object types: Near-IR Source (λ < 3 µm),Spectroscopic Binary,Star,Infra-Red Source,UV-emission Source 
 Star "18 Com A"
 {
-	DateUpdated     "2024-05-06"
+	DateUpdated     "2026-12-15"
 	ParentBody      "18 Com"
 	Class           "F5IV"
-	AbsMagn         1.56 // 计算的值
-	MassKg          2.75942600366735e+30 // log(g) = 3.506 cm/s^2
-	RadSol          3.445008 // Gaia DR3
-	LumBol          18.3458690606147 // 计算的值
-	Teff            6436
-	FeH             -0.67
+	AbsMagn         1.5589168134382863 // -500E-6
+	MassSol         1.7275
+	RadSol          3.4025
+	LumBol          18.719622663865685 // 计算的值
+	Teff            6509 // Gaia DR4
+	FeH             0.149
+	Age             1.9164610627353893 // log(Age) = 9.2825
 
 	BinaryOrbit     
 	{

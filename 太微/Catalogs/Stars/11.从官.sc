@@ -11,5 +11,11 @@ Star "从官(太微垣)/92 Leo/HIP 56975/Gaia DR3 3979585824525695616/TIC 119573
 	AppMagn         5.255
 	Class           "K1III"
 	// Measures     
-	AbsMagn         0.93 // 计算的值
+	AbsMagn         0.9261519450944332 // +0.0075
+	MassSol         2.06 // 2.1
+	RadSol          8.67
+	LumBol          41.182128767930195 // 计算的值
+	Teff            4966 // Gaia DR4
+	FeH             0.072
+	Age             1.1220184543019653 // log(Age) = 9.05
 }

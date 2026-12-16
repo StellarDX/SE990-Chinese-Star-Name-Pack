@@ -16,7 +16,7 @@ Star "HD 102660 A"
 	BinaryOrbit // Gaia DR4 OrbitalAlternative
 	{
 		PeriodDays      2.7818466292894146
-		//SemiMajorAxis   0.017148709097095725 // 0.276526363932488 mas (A)
+		Separation      0.05368250573497828 // 0.276526363932488 mas (A)
 		Eccentricity    0.37272364339758124
 		Inclination     49.62659185870278
 		AscendingNode   125.35339504439918
@@ -29,7 +29,8 @@ Star "HD 102660 A"
 Star "HD 102660 B"
 {
 	ParentBody      "HD 102660"
-	Class           "F5.8?"
+	Class           ""
+	MassSol         0.8519483293711326 // 根据主星轨道计算
 }
 
 // Object HD 102103  ---  High Proper Motion Star  ---  OID=@1845203   (@@38317,5)  ---  coobox=13171 
@@ -87,7 +88,7 @@ Star "95 Leo A"
 	BinaryOrbit // Gaia DR4 Orbital-Elliptical
 	{
 		PeriodDays      851.6592052093065
-		//SemiMajorAxis   0.23779974060001594 // 1.8443985680677837 mas (A)
+		Separation      2.4763858701533694 // 1.8443985680677837 mas (A)
 		Eccentricity    0.2552571859677811
 		Inclination     112.35945548581499
 		AscendingNode   43.10958719219462
@@ -100,7 +101,8 @@ Star "95 Leo A"
 Star "95 Leo B"
 {
 	ParentBody      "95 Leo"
-	Class           "A5.5?"
+	Class           ""
+	MassSol         0.268224812567226 // 根据主星轨道计算
 }
 
 // Object HD 102910  ---  High Proper Motion Star  ---  OID=@1864309   (@@38322,7)  ---  coobox=13182 

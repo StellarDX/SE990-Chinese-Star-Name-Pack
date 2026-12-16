@@ -166,5 +166,6 @@ Star "HD 217382 A"
 Star "HD 217382 B"
 {
 	ParentBody      "HD 217382"
-	Class           "A2.1?"
+	Class           ""
+	MassSol         1.575962616513416 // 根据主星轨道计算
 }

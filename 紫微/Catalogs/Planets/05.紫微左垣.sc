@@ -149,7 +149,7 @@ Star "ZET Dra A"
 	BinaryOrbit // Gaia DR4 Orbital/Elliptical
 	{
 		PeriodDays      1625.71519597719
-		//SemiMajorAxis   1.9244812486608351 // 15.06368452576782 mas (A)
+		Separation      5.633047049488234 // 15.06368452576782 mas (A)
 		Eccentricity    0.8177296725877863
 		Inclination     99.53283599695564
 		AscendingNode   25.94981874598318
