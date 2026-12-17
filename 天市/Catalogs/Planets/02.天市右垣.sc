@@ -4,32 +4,33 @@ Remove "Kornephoros A" {ParentBody "Kornephoros"}
 Remove "BET Her B" {ParentBody "Kornephoros"}
 Star "BET Her A"
 {
-	DateUpdated     "2024-05-14"
+	DateUpdated     "2026-12-17"
 	ParentBody      "BET Her"
 	Class           "G7IIIaFe-0.5"
 	AbsMagn         -0.49
-	MassSol         2.9
-	RadSol          17
-	LumBol          151
-	Teff            4887
-	FeH             -0.27
+	MassSol         2.85
+	RadSol          15.92
+	LumBol          153.7
+	Teff            5092
+	FeH             -0.115
+	Age             0.420
 
 	BinaryOrbit     
 	{
-		PeriodDays      410.6
-		Separation      0.520444280199756 // 11.37 mas
-		Eccentricity    0.55
+		Period          1.1254
+		Separation      1.4 // 1.8
+		Eccentricity    0.5613
 		Inclination     53.8
 		AscendingNode   341.9
-		Epoch           2415500.4
-		ArgOfPericenter 24.6
+		Epoch           2453310.9
+		ArgOfPericenter 21.9
 		MeanAnomaly     0
 	}
 }
 
 Star "BET Her B"
 {
-	DateUpdated     "2024-05-14"
+	DateUpdated     "2026-12-17"
 	ParentBody      "BET Her"
 	Class           ""
 	MassSol         0.9
@@ -77,15 +78,16 @@ Remove "BET Ser A" {ParentBody "BET Ser (AB)"}
 Remove "BET Ser B" {ParentBody "BET Ser (AB)"}
 Star "BET Ser A"
 {
-	DateUpdated     "2024-05-14"
+	DateUpdated     "2026-12-17"
 	ParentBody      "BET Ser"
 	Class           "A2IV"
 	AbsMagn         0.30
-	MassSol         1.94
-	Radius          3718461.14991127 // log(g) = 3.27 cm/s^2
-	LumBol          163.52828973796983 // 计算的值
-	Teff            8928
-	Age             0.267
+	MassSol         1.828
+	DimensionsSol   (8.39, 6.14, 8.39)
+	LumBol          58.17
+	Teff            6967
+	Temperature     (6967, 9359, 6967)
+	Age             0.610
 
 	BinaryOrbit     
 	{
@@ -105,41 +107,90 @@ Star "BET Ser B/Gaia DR3 1195823181311716096/TIC 119885025/ADS 9778 B/AG+15 1579
 
 // Object * del Ser  ---  Double or Multiple Star  ---  OID=@2711667   (@@49307,4)  ---  coobox=17513 
 // Object types: Near-IR Source (λ < 3 µm),Mid-IR Source (3 to 30 µm),Double or Multiple Star,Star,Infra-Red Source 
+// NoirLab: https://www.ctio.noirlab.edu/~atokovin/stars/stars.php?cat=HIP&number=76276
+// 参考文献：
 Remove "DEL Ser (AB)" {ParentBody "DEL Ser"}
 Remove "DEL Ser (CD)" {ParentBody "DEL Ser"}
 Remove "DEL Ser A" {ParentBody "DEL Ser (AB)"}
 Remove "DEL Ser B" {ParentBody "DEL Ser (AB)"}
 Remove "DEL Ser C" {ParentBody "DEL Ser (CD)"}
 Remove "DEL Ser D" {ParentBody "DEL Ser (CD)"}
-Star "DEL Ser A"
+Barycenter "DEL Ser A"
 {
-	DateUpdated     "2024-05-14"
 	ParentBody      "DEL Ser"
+	BinaryOrbit // VB6_Izm2019  STF1954AB Gr.4
+	{
+		Period          1150.1045
+		Separation      446.01398599621723 // 6.378 asec
+		Eccentricity    0.683
+		Inclination     101.2
+		AscendingNode   162.1
+		Epoch           2502292.7454655273
+		ArgOfPericenter 80.4
+		MeanAnomaly     0
+	}
+}
+
+Star "DEL Ser Aa"
+{
+	DateUpdated     "2026-12-17"
+	ParentBody      "DEL Ser A"
 	Class           "A9IV"
 	AbsMagn         -0.42
-	MassSol         2.6
-	RadSol          5.2
+	MassSol         1.98
+	RadSol          4.6
 	LumBol          76
-	Teff            7364
+	Teff            6430
 	FeH             -0.02
+	Age             1.12
 
 	BinaryOrbit     
 	{
-		Period          3200
-		Separation      279.020963268078 // 3.99 asec
+		PeriodDays      265
+		Separation      1.3
 	}
+}
+
+Star "DEL Ser Ab"
+{
+	DateUpdated     "2026-12-17"
+	ParentBody      "DEL Ser A"
+	Class           ""
+	MassSol         1.80
+	RadSol          2.50
+	LumBol          15.727561683714377 // 计算的值
+	Teff            7270
+	Age             1.12
 }
 
 // Object * del Ser B  ---  High Proper Motion Star  ---  OID=@11606485   (@@-1,255)  ---  coobox=17513 
 // Object types: High Proper Motion Star,Double or Multiple Star,Star 
 Star "DEL Ser B/Gaia DR3 1165987658411091200/TYC 933-1239-1/13 Ser B/ADS 9701 B/BD+11 2821B/CCDM J15348+1033B/CSI+11 2821 2/GC 20941/GCRV 8986/HD 138917/HR 5788/IDS 15300+1052 B/PPM 131518/ROT 2202/SAO 101623/SKY# 28167/UBV M 20843/WDS J15348+1032B/** STF 1954B/PLX 3517.00B/WEB 12949/Gaia DR2 1165987658411091200"
 {
-	DateUpdated     "2024-05-14"
+	DateUpdated     "2026-12-17"
 	ParentBody      "DEL Ser"
 	Class           "F0IV"
-	MassSol         1.7
-	RadSol          2.6
+	MassSol         1.88
+	RadSol          3.4
 	LumBol          18.7
-	Teff            7492
+	Teff            6660
 	FeH             -0.17
+	Age             1.26
+}
+
+// Object * zet Oph  ---  Be Star  ---  OID=@2579741   (@@51657,0)  ---  coobox=17175 
+// Object types: Be Star,Variable Star,HII Region,Mid-IR Source (3 to 30 µm),Near-IR Source (λ < 3 µm),Star,Star,Infra-Red Source,UV-emission Source,X-ray Source 
+Star "ZET Oph A"
+{
+	DateUpdated     "2026-12-17"
+	ParentBody      "ZET Oph"
+	Class           "O9.5V"
+	AbsMagn         -4.2
+	MassSol         18.7
+	DimensionsSol   (18.2, 15, 18.2)
+	LumBol          49000
+	Teff            30700
+	Temperature     (30700, 39000, 30700)
+	RotationPeriod  24
+	Age             0.0063
 }

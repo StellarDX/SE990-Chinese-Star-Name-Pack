@@ -34,6 +34,7 @@ Star "DEL Her Ab"
 
 // Object * mu.01 Her  ---  Double or Multiple Star  ---  OID=@2799583   (@@134593,0)  ---  coobox=18343 
 // Object types: High Proper Motion Star,Double or Multiple Star,Near-IR Source (λ < 3 µm),Star,Infra-Red Source,UV-emission Source,X-ray Source 
+// NoirLab: https://www.ctio.noirlab.edu/~atokovin/stars/stars.php?cat=ADS&number=10786
 Remove "MU Her A"{ParentBody "MU Her"}
 Remove "MU Her BC"{ParentBody "MU Her"}
 Remove "MU Her Aa"{ParentBody "MU Her A"}
@@ -43,46 +44,52 @@ Remove "MU Her C"{ParentBody "MU Her BC"}
 Barycenter "MU1 Her/GJ 695 A/HIP 86974/Gaia DR3 4594497769766809216/TIC 460067868/PLX 4060/ASCC 697588/LSPM J1746+2743E/USNO-B1.0 1177-00371509/86 Her/MU Her A/2E 3947/ADS 10786 A/AG+27 1677/BD+27 2888/CCDM J17465+2744A/CSI+27 2888 1/Ci 20 1065/FK5 667/GC 24138/GCRV 10285/GEN# +1.00161797A/GSC 02085-03062/HD 161797/HD 161797A/HIC 86974/HR 6623/IDS 17425+2747 A/IRAS 17444+2744/IRC +30312/JP11 2891/LFT 1374/LHS 3326/LTT 15266/N30 3954/NLTT 45435/PMC 90-93 473/PPM 106324/ROT 2489/SAO 85397/SKY# 32126/SPOCS 764/SRS 30667/TD1 20993/TYC 2085-3062-1/UBV 15136/USNO 873/YZ 27 8419/Zkh 264/uvby98 100161797 A/2MASS J17462752+2743142/1E 1744.4+2744/1RXS J174627.3+274322/2E 1744.5+2744/WDS J17465+2743Aa,Ab/WDS J17465+2743A/** TRN 2/** STF 2220A/** ABT 14A/PMSC 17425+2747A/WEB 14673/Gaia DR2 4594497769763697792"
 {
 	ParentBody      "ADS 10786"
-	BinaryOrbit     
+	BinaryOrbit // 2026A&A...709A.145M
 	{
-		Period          3384
-		Separation      281.926673109438 // 119.9248 asec
+		Period          12905.46
+		Separation      1132
+		Eccentricity    0.879
+		Inclination     79.58
+		AscendingNode   238.05
+		Epoch           4690500.10
+		ArgOfPericenter 110.6
+		MeanAnomaly     0
 	}
 }
 
 Star "MU1 Her A"
 {
-	DateUpdated     "2024-05-10"
+	DateUpdated     "2026-12-17"
 	ParentBody      "MU1 Her"
 	Class           "G5IV"
 	AbsMagn         3.82
-	MassSol         1.11
-	RadSol          1.73
-	LumBol          2.54
-	Teff            5560
-	FeH             0.28
+	MassSol         1.134
+	RadSol          1.709
+	LumBol          2.557
+	Teff            5596
+	FeH             0.26
 	RotationPeriod  1248
-	Age             7.8
+	Age             8.4
 
-	BinaryOrbit     
+	BinaryOrbit // 2026A&A...709A.145M
 	{
-		Period          98.9
-		Separation      24.1818145674627 // 2.9 asec
-		Eccentricity    0.44
-		Inclination     62.82
-		AscendingNode   80.4
-		Epoch           2422726.923914278857410
-		ArgOfPericenter 34
+		Period          78.987
+		Separation      20.418
+		Eccentricity    0.379
+		Inclination     62.39
+		AscendingNode   267.50
+		Epoch           2460156.6
+		ArgOfPericenter 230.303
 		MeanAnomaly     0
 	}
 }
 
 Star "MU1 Her B"
 {
-	DateUpdated     "2024-05-10"
+	DateUpdated     "2026-12-17"
 	ParentBody      "MU1 Her"
 	Class           "M4V"
-	MassSol         0.32
+	MassSol         0.2286
 }
 
 // Object * mu.02 Her  ---  Double or Multiple Star  ---  OID=@5545921   (@@-1,255)  ---  coobox=18343 
@@ -94,35 +101,39 @@ Barycenter "MU2 Her/TIC 460067872/IDS 17425+2747 BC/ADS 10786 BC/WDS J17465+2743
 
 Star "MU2 Her A"
 {
-	DateUpdated     "2024-05-10"
+	DateUpdated     "2026-12-17"
 	ParentBody      "MU2 Her"
 	Class           "M3.5V"
 	AbsMagn         10.26
-	MassSol         0.44
-	RadSol          0.60
+	MassSol         0.417
+	RadSol          0.378
 	LumBol          0.087
-	Teff            4050
-	FeH             0.21
+	Teff            3100
+	FeH             0.40
 
-	BinaryOrbit     
+	BinaryOrbit // 2026A&A...709A.145M
 	{
-		Period          43.127
-		Separation      11.548934661429 // 1.385 asec
-		Eccentricity    0.1796
-		Inclination     66.06
-		AscendingNode   60.07
-		Epoch           2454588.827124939765781
-		ArgOfPericenter 352.85
+		Period          43.141
+		Separation      11.705
+		Eccentricity    0.179
+		Inclination     66.10
+		AscendingNode   60.48
+		Epoch           2454637.0
+		ArgOfPericenter 353.430
 		MeanAnomaly     0
 	}
 }
 
 Star "MU2 Her B"
 {
-	DateUpdated     "2024-05-10"
+	DateUpdated     "2026-12-17"
 	ParentBody      "MU2 Her"
 	Class           ""
-	MassSol         0.39
+	MassSol         0.445
+	RadSol          0.378
+	LumBol          0.01188705060040991 // 计算的值
+	Teff            3100
+	FeH             0.40
 }
 
 // Object * 112 Her  ---  Spectroscopic Binary  ---  OID=@2768715   (@@57559,0)  ---  coobox=19671 
@@ -164,15 +175,18 @@ Remove "ZET Aql A" {ParentBody "ZET Aql"}
 Remove "ZET Aql B" {ParentBody "ZET Aql"}
 Star "ZET Aql A"
 {
-	DateUpdated     "2024-05-10"
+	DateUpdated     "2026-12-17"
 	ParentBody      "GJ 4095"
 	Class           "A0IV-Vnn"
 	AbsMagn         0.96
-	MassSol         2.37
-	RadSol          2.27
-	LumBol          39.4
-	Teff            9620
+	MassSol         2.53
+	DimensionsSol   (5.524, 4.296, 5.524)
+	LumBol          52.5
+	Teff            8680
+	Temperature     (8680, 10952, 8680)
 	FeH             -0.52
+	RotationPeriod  10.575
+	Obliquity       85
 	Age             0.100
 }
 
@@ -217,17 +231,24 @@ Remove "TET1 Ser" {ParentBody "TET Ser"}
 Remove "TET2 Ser" {ParentBody "TET Ser"}
 Star "TET1 Ser/HIP 92946/Gaia DR3 4281199284413726208/WISEA J185613.26+041212.9/TIC 227271980/PLX 4387/63 Ser A/ADS 11853 A/AG+04 2420/BD+04 3916/CCDM J18563+0413A/CSI+04 3916 1/FK5 709/GC 25991/GCRV 11384/GEN# +1.00175638A/HD 175638/HIC 92946/HR 7141/IDS 18512+0404 A/N30 4197/PMC 90-93 503/PPM 166832/ROT 2686/SAO 124068/SKY# 34895/UBV 16083/YZ 4 6429/[GS83] 24/uvby98 100175638 A/2MASS J18561318+0412130/SSTGLMC G037.2178+00.8541/WDS J18562+0412A/TYC 457-687-1/AKARI-IRC-V1 J1856131+041213/WISE J185613.23+041213.1/WEB 16096/Gaia DR2 4281199284413726208"
 {
-	DateUpdated     "2024-05-10"
+	DateUpdated     "2026-12-17"
 	ParentBody      "ADS 11853 AB"
 	Parallax        24.2696
 	AppMagn         4.57
 	Class           "A5V"
 	AbsMagn         1.5 // 计算的值
+	MassSol         1.94
+	RadSol          2.21
+	LumBol          24
+	Teff            8019
+	Age             0.594
 
 	BinaryOrbit     
 	{
+		Epoch           2458484
 		Period          14000
 		Separation      900
+		PositionAngle   106
 	}
 }
 
@@ -235,36 +256,36 @@ Star "TET1 Ser/HIP 92946/Gaia DR3 4281199284413726208/WISEA J185613.26+041212.9/
 // Object types: High Proper Motion Star,Near-IR Source (λ < 3 µm),Mid-IR Source (3 to 30 µm),Double or Multiple Star,Star 
 Star "TET2 Ser/HIP 92951/Gaia DR3 4281199318773462016/WISEA J185614.65+041207.6/TIC 227271997/63 Ser B/ADS 11853 B/AG+04 2421/BD+04 3917/CCDM J18563+0413B/GC 25993/GCRV 11385/GEN# +1.00175639/HD 175639/HIC 92951/HR 7142/IDS 18512+0404 B/JP11 3045/PPM 166833/ROT 2687/SAO 124070/SKY# 34897/UBV 16084/UBV M 23327/YZ 4 6430/uvby98 100175639/2MASS J18561464+0412078/WDS J18562+0412B/TYC 457-688-1/** STF 2417B/AKARI-IRC-V1 J1856145+041207/WISE J185614.66+041208.2/WEB 16097/Gaia DR2 4281199318773462016"
 {
-	DateUpdated     "2024-05-10"
+	DateUpdated     "2026-12-17"
 	ParentBody      "ADS 11853 AB"
 	Parallax        24.531
 	AppMagn         4.98
 	Class           "A5Vn"
 	AbsMagn         1.93 // 计算的值
-	MassKg          3.2148162272841e+30 // log(g) = 3.992 cm/s^2
-	RadSol          2.125 // Gaia DR3
-	LumBol          13.7161249386884 // 计算的值
-	Teff            7620
-	FeH             -0.51
+	MassSol         1.768
+	RadSol          2.094
+	LumBol          13.32
+	Teff            7631
+	Age             0.390
 }
 
 // Object * nu. Oph b  ---  Extra-solar Planet  ---  OID=@5499603   (@@-1,255)  ---  coobox=17387
 // Object types: Extra-solar Planet,Star,Extra-solar Planet Candidate
 Remove "NU Oph b" {ParentBody "NU Oph"}
-Planet "NU Oph b"
+Star "NU Oph b"
 {
 	ParentBody     "WISE J175901.62-094626.8"
 	DiscMethod     "RadVel"
 	DiscDate       "2004"
-	MassJup        22.2 // 22.2-81.7
+	MassJup        24.2 // 已证实为褐矮星
 
 	Orbit
 	{
 		Epoch           2452034.2
-		PeriodDays      530.73
-		SemiMajorAxis   1.803
+		Period          1.45081
+		SemiMajorAxis   1.77
 		Eccentricity    0.124
-		Inclination     16 // 90
+		Inclination     84
 		ArgOfPericen    9.93
 	}
 }
@@ -272,26 +293,27 @@ Planet "NU Oph b"
 // Object * nu. Oph c  ---  Extra-solar Planet  ---  OID=@7894072   (@@-1,255)  ---  coobox=17387
 // Object types: Extra-solar Planet,Star,Extra-solar Planet Candidate
 Remove "NU Oph c" {ParentBody "NU Oph"}
-Planet "NU Oph c"
+Star "NU Oph c"
 {
 	ParentBody     "WISE J175901.62-094626.8"
 	DiscMethod     "RadVel"
 	DiscDate       "2010"
-	MassJup        24.7 // 24.7 - 92.0 MJup
+	MassJup        26.8 // 已证实为褐矮星
 
 	Orbit
 	{
 		Epoch           2453038
-		PeriodDays      3188.95
-		SemiMajorAxis   6.022
-		Eccentricity    0.178
-		Inclination     16 // 90
+		Period          8.693
+		SemiMajorAxis   5.85
+		Eccentricity    0.185
+		Inclination     64
 		ArgOfPericen    8.27
 	}
 }
 
 // Object * ksi Ser  ---  Spectroscopic Binary  ---  OID=@2562034   (@@53748,5)  ---  coobox=17328 
 // Object types: Spectroscopic Binary,High Proper Motion Star,Double or Multiple Star,Near-IR Source (λ < 3 µm),Star,Infra-Red Source,UV-emission Source,X-ray Source 
+// NoirLab: https://www.ctio.noirlab.edu/~atokovin/stars/stars.php?cat=HIP&number=86263
 Remove "KSI Ser A"{ParentBody "KSI Ser"}
 Remove "KSI Ser Aa"{ParentBody "KSI Ser A"}
 Remove "KSI Ser Ab"{ParentBody "KSI Ser A"}
@@ -310,12 +332,12 @@ Barycenter "KSI Ser A"
 
 Star "KSI Ser A1"
 {
-	DateUpdated     "2024-05-11"
+	DateUpdated     "2026-12-17"
 	ParentBody      "KSI Ser A"
 	Class           "A9IIIpSr:"
 	AbsMagn         1.00
 	MassSol         2.06
-	Radius          2461628.24758213 // 计算的值
+	RadSol          3.695
 	LumBol          30.6
 	Teff            7217
 	FeH             0.07
@@ -352,22 +374,26 @@ Remove "Sabik A" {ParentBody "Sabik"}
 Remove "Sabik B" {ParentBody "Sabik"}
 Star "ETA Oph A"
 {
-	DateUpdated     "2024-05-11"
+	DateUpdated     "2026-12-17"
 	ParentBody      "ETA Oph"
-	Class           "A1IV"
+	Class           "A2V"
 	AbsMagn         0.26 // 计算的值
-	MassSol         2.966
+	MassSol         2.25
+	RadSol          2.5
+	LumBol          35
+	Teff            9000
 	FeH             -0.01
+	Age             0.500
 
 	BinaryOrbit     
 	{
-		Period          87.58
-		Separation      37.8217077586985 // 1.396 asec
-		Eccentricity    0.950
-		Inclination     95.2
-		AscendingNode   38.9
-		Epoch           2460558.710864014923573
-		ArgOfPericenter 94.8
+		Period          87.77
+		Separation      31.05
+		Eccentricity    0.93077
+		Inclination     96.305
+		AscendingNode   39.241
+		Epoch           2460502.4635654027
+		ArgOfPericenter 95.90
 		MeanAnomaly     0
 	}
 }
@@ -375,6 +401,10 @@ Star "ETA Oph A"
 Star "ETA Oph B"
 {
 	ParentBody      "ETA Oph"
-	Class           "A1IV"
-	MassSol         3.478
+	Class           "A2V"
+	MassSol         2.03
+	RadSol          2.0
+	LumBol          21
+	Teff            8700
+	Age             0.500
 }
