@@ -52,16 +52,16 @@ Remove "RHO Her C" {ParentBody "RHO Her"}
 Barycenter "RHO Her A/Gaia DR3 1337345927125084416/PLX 3953/75 Her A/ADS 10526 A/BD+37 2878A/CCDM J17236+3708A/CSI+37 2878 1/GC 23544/GCRV 10054/HD 157779/HR 6485/IDS 17202+3714 A/N30 3878/ROT 2445/SAO 66001/ALS 16445/WDS J17237+3709Aa,Ab/Renson 44340/TYC 2604-1777-1/PMSC 17202+3714AP/** MCA 48/UCAC4 636-055263/** STF 2161A/WEB 14371/Gaia DR2 1337345927125084416"
 {
 	ParentBody      "RHO Her"
-	/*BinaryOrbit // B为光学伴星
+	BinaryOrbit
 	{
 		Period          2862
 		Separation      407.072035678059 // 4.05 asec
-	}*/
+	}
 }
 
 Star "RHO Her Aa"
 {
-	DateUpdated     "2024-05-19"
+	DateUpdated     "2026-12-18"
 	ParentBody      "RHO Her A"
 	Parallax        9.9491
 	AppMagn         4.51
@@ -80,7 +80,7 @@ Star "RHO Her Aa"
 
 Star "RHO Her Ab"
 {
-	DateUpdated     "2024-05-19"
+	DateUpdated     "2026-12-18"
 	ParentBody      "RHO Her A"
 	Class           ""
 	MassSol         2.93
@@ -88,9 +88,9 @@ Star "RHO Her Ab"
 
 // Object * rho Her B  ---  Star  ---  OID=@2896864   (@@53108,3)  ---  coobox=18374 
 // Object types: Double or Multiple Star,Star 
-/*Star "RHO Her B/Gaia DR3 1337345922829546752/75 Her B/ADS 10526 B/BD+37 2878B/CCDM J17236+3708B/CSI+37 2878 2/GC 23543/GCRV 10053/HD 157778/HR 6484/IDS 17202+3714 B/ROT 2444/SAO 66000/SKY# 31384/UBV M 22173/WDS J17237+3709B/** STF 2161B/PMSC 17202+3714B/TYC 2604-1776-1/UCAC4 636-055262/WEB 14370/Gaia DR2 1337345922829546752"
+Star "RHO Her B/Gaia DR3 1337345922829546752/75 Her B/ADS 10526 B/BD+37 2878B/CCDM J17236+3708B/CSI+37 2878 2/GC 23543/GCRV 10053/HD 157778/HR 6484/IDS 17202+3714 B/ROT 2444/SAO 66000/SKY# 31384/UBV M 22173/WDS J17237+3709B/** STF 2161B/PMSC 17202+3714B/TYC 2604-1776-1/UCAC4 636-055262/WEB 14370/Gaia DR2 1337345922829546752"
 {
-	DateUpdated     "2024-05-19"
+	DateUpdated     "2026-12-18"
 	ParentBody      "RHO Her"
 	Parallax        8.9108
 	AppMagn         5.398
@@ -100,4 +100,4 @@ Star "RHO Her Ab"
 	Radius          3301689.73685296 // log(g) = 3.6 cm/s^2
 	LumBol          119.21936182180526 // 计算的值
 	Teff            8755
-}*/
+}

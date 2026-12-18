@@ -2,7 +2,7 @@
 // Object types: Double or Multiple Star,High Proper Motion Star,Double or Multiple Star,Near-IR Source (λ < 3 µm),Variable Star,Star,Infra-Red Source,UV-emission Source 
 Star "KSI CrB A"
 {
-	DateUpdated     "2024-05-19"
+	DateUpdated     "2026-12-18"
 	ParentBody      "KSI CrB"
 	Class           "G9IIIFe-0.5"
 	AbsMagn         1.04
@@ -15,13 +15,9 @@ Star "KSI CrB A"
 
 	BinaryOrbit     
 	{
-		RefPlane        "Equator"
-		SemiMajorAxis   52.4558083
-		Eccentricity    0.854705531
-		Inclination     1.88124442
-		AscendingNode   0
-		ArgOfPericenter 125.661309
-		MeanAnomaly     -46.8029494
+		Epoch           2454831
+		Separation      5.293159609120478
+		PositionAngle   139.4
 	}
 }
 
@@ -37,36 +33,36 @@ Remove "ZET Her A" {ParentBody "ZET Her"}
 Remove "ZET Her B" {ParentBody "ZET Her"}
 Star "ZET Her A"
 {
-	DateUpdated     "2024-05-19"
+	DateUpdated     "2026-12-18"
 	ParentBody      "HIP 81693"
 	Class           "F9IV"
 	AbsMagn         2.65
-	MassSol         1.45
-	RadSol          2.56 // 2.61
-	LumBol          6.55
-	Teff            5820
+	MassSol         1.556
+	RadSol          2.76
+	LumBol          7.372
+	Teff            5760
 	FeH             0.04
 	Age             6.2
 
 	BinaryOrbit     
 	{
-		Period          34.45
-		Separation      14.2520203498377 // 1.33 asec
-		Eccentricity    0.46
-		Inclination     131
-		AscendingNode   50
-		Epoch           2439747.210377473849803
-		ArgOfPericenter 291
+		Period          34.383
+		Separation      14.282
+		Eccentricity    0.45783
+		Inclination     130.817
+		AscendingNode   53.28
+		Epoch           2464910.6
+		ArgOfPericenter 295.400
 		MeanAnomaly     0
 	}
 }
 
 Star "ZET Her B"
 {
-	DateUpdated     "2024-05-19"
+	DateUpdated     "2026-12-18"
 	ParentBody      "HIP 81693"
 	Class           "G7V"
-	MassSol         0.98
+	MassSol         0.908
 	RadSol          0.915 // 0.920
 	LumBol          0.62
 	Teff            5300

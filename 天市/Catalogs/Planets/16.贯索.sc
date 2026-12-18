@@ -38,34 +38,35 @@ Remove "Nusakan A" {ParentBody "Nusakan"}
 Remove "Nusakan B" {ParentBody "Nusakan"}
 Star "BET CrB A"
 {
-	DateUpdated     "2024-05-18"
+	DateUpdated     "2026-12-18"
 	ParentBody      "BET CrB"
 	Class           "F2VpSrCrEuSi"
 	AbsMagn         0.91 // 计算的值
-	MassSol         2.09
+	MassSol         2.03
 	RadSol          2.63
 	LumBol          25.3
 	Teff            7980
+	FeH             0.28
 
 	BinaryOrbit     
 	{
-		Period          10.27
-		Separation      7.34177005290521 // 0.205 asec
-		Eccentricity    0.524
-		Inclination     111.1
-		AscendingNode   148.2
-		Epoch           2444424.501975063234568
-		ArgOfPericenter 1.3
+		PeriodDays      3848.54
+		Separation      7.305411522043992 // 0.204008 asec
+		Eccentricity    0.53971
+		Inclination     111.452
+		AscendingNode   148.041
+		Epoch           2444413.3
+		ArgOfPericenter 0.21
 		MeanAnomaly     0
 	}
 }
 
 Star "BET CrB B"
 {
-	DateUpdated     "2024-05-18"
+	DateUpdated     "2026-12-18"
 	ParentBody      "BET CrB"
 	Class           "F2"
-	MassSol         1.40
+	MassSol         1.49
 	RadSol          1.56
 	LumBol          4.5
 	Teff            6750
@@ -79,36 +80,37 @@ Remove "Alphecca A" {ParentBody "Alphecca"}
 Remove "Alphecca B" {ParentBody "Alphecca"}
 Star "ALF CrB A"
 {
-	DateUpdated     "2024-05-18"
+	DateUpdated     "2026-12-18"
 	ParentBody      "ALF CrB"
 	Class           "A0V"
 	AbsMagn         0.16
-	MassSol         2.58
-	RadSol          2.89 // 3.04
+	MassSol         2.581
+	RadSol          3.059
 	LumBol          74
 	Teff            9700
-	Age             0.314
+	Age             0.400
 
 	BinaryOrbit     
 	{
 		PeriodDays      17.3599
-		Separation      0.2
-		Eccentricity    0.370
+		Separation      0.19379
+		Eccentricity    0.3794
 		Inclination     88.2
-		ArgOfPericenter 311
+		Epoch           2456646
+		ArgOfPericenter 132.32
 		MeanAnomaly     0
 	}
 }
 
 Star "ALF CrB B"
 {
-	DateUpdated     "2024-05-18"
+	DateUpdated     "2026-12-18"
 	ParentBody      "ALF CrB"
 	Class           "G5V"
 	AbsMagn         5.05
-	MassSol         0.92
-	RadSol          0.90
-	LumBol          0.81
+	MassSol         0.922
+	RadSol          0.906
+	LumBol          0.83
 	Teff            5800
 }
 
@@ -153,16 +155,16 @@ Remove "EPS CrB A" {ParentBody "EPS CrB"}
 Remove "EPS CrB B" {ParentBody "EPS CrB"}
 Star "EPS CrB A"
 {
-	DateUpdated     "2024-05-18"
+	DateUpdated     "2026-12-18"
 	ParentBody      "HIP 78159"
 	Class           "K2IIIab"
 	AbsMagn         -0.02
-	MassSol         1.44
-	RadSol          21
-	LumBol          151
-	Teff            4365
+	MassSol         1.69
+	RadSol          23.87
+	LumBol          194
+	Teff            4408
 	FeH             -0.22
-	Age             4.13
+	Age             1.600 // ?????
 
 	BinaryOrbit     
 	{
@@ -203,15 +205,16 @@ Remove "IOT CrB A" {ParentBody "IOT CrB"}
 Remove "IOT CrB B" {ParentBody "IOT CrB"}
 Star "IOT CrB A"
 {
-	DateUpdated     "2024-05-18"
+	DateUpdated     "2026-12-18"
 	ParentBody      "HIP 78493"
 	Class           "A0IIIspHgMnEu"
 	AbsMagn         0.08
-	MassSol         1.90350906139727 // log(g) = 3.84 cm/s^2
-	Radius          1910908.34802122 // 计算的值
-	LumBol          90
-	Teff            10727
+	MassSol         3.16
+	RadSol          3.93
+	LumBol          159
+	Teff            7601
 	FeH             -0.01
+	Age             0.273
 
 	BinaryOrbit     
 	{
@@ -254,19 +257,19 @@ Star "RHO CrB A"
 // Object types: Extra-solar Planet,Extra-solar Planet,Star,Extra-solar Planet Candidate
 Planet "RHO CrB b/HD 143761b"
 {
-	DateUpdated    "2023-11-22"
+	DateUpdated    "2026-12-18"
 	ParentBody     "RHO CrB A"
 	DiscMethod     "RadVel"
 	DiscDate       "1997"
 	Class          "GasGiant"
-	MassJup        1.093
+	MassJup        1.0950
 
 	Orbit
 	{
 		Epoch           2455498.7
-		PeriodDays      39.8438
+		PeriodDays      39.849
 		SemiMajorAxis   0.2245
-		Eccentricity    0.038
+		Eccentricity    0.046
 		ArgOfPericen    -90.36
 	}
 }
@@ -275,28 +278,28 @@ Planet "RHO CrB b/HD 143761b"
 // Object types: Extra-solar Planet,Extra-solar Planet,Star
 Planet "RHO CrB c/HD 143761c"
 {
-	DateUpdated    "2023-11-22"
+	DateUpdated    "2026-12-18"
 	ParentBody     "RHO CrB A"
 	DiscMethod     "RadVel"
 	DiscDate       "2016"
 	Class          "IceGiant"
-	Mass           28.2
+	Mass           27.4
 
 	Orbit
 	{
 		Epoch           2455609
-		PeriodDays      102.19
+		PeriodDays      102.0
 		SemiMajorAxis   0.4206
-		Eccentricity    0.096
+		Eccentricity    0.048
 		ArgOfPericen    9.7
 	}
 }
 
 // Object * rho CrB d  ---  Extra-solar Planet  ---  OID=@23916483   (@@-1,255)  ---  coobox=17868
 // Object types: Extra-solar Planet,Star,Extra-solar Planet Candidate
-Planet	"RHO CrB d"
+/*Planet	"RHO CrB d" // 光谱仪误差导致的
 {
-	DateUpdated    "2023-11-22"
+	DateUpdated    "2026-12-18"
 	ParentBody     "RHO CrB A"
 	DiscMethod     "RadVel"
 	DiscDate       "2023"
@@ -311,25 +314,25 @@ Planet	"RHO CrB d"
 		Eccentricity    0.0
 		ArgOfPericen    0
 	}
-}
+}*/
 
 // Object * rho CrB e  ---  Extra-solar Planet Candidate  ---  OID=@24129326   (@@-1,255)  ---  coobox=17868
 // Object types: Star,Extra-solar Planet Candidate
 Planet	"RHO CrB e"
 {
-	DateUpdated    "2023-11-22"
+	DateUpdated    "2026-12-18"
 	ParentBody     "RHO CrB A"
 	DiscMethod     "RadVel"
 	DiscDate       "2023"
 	Class          "Terra" // ?
-	Mass           3.79
+	Mass           3.71
 
 	Orbit
 	{
 		Epoch           2455496.2
-		PeriodDays      12.949
+		PeriodDays      12.904
 		SemiMajorAxis   0.1061
-		Eccentricity    0.126
+		Eccentricity    0.082
 		ArgOfPericen    -0.6
 	}
 }

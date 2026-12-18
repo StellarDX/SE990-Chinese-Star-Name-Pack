@@ -3,7 +3,7 @@
 Remove "PI Her"
 Star "女床一/PI Her/WISE J171502.79+364832.7/Gaia DR3 1339952869195300608/HIP 84380/TIC 85521725/PLX 3921/67 Her/AG+36 1494/BD+36 2844/DO 15875/FK5 643/GC 23302/GCRV 9955/GEN# +1.00156283/GSC 02604-01774/HD 156283/HIC 84380/HR 6418/IRAS 17133+3651/IRC +40295/JP11 2839/N30 3846/NSV 8431/PMC 90-93 457/PPM 80052/RAFGL 1950/ROT 2428/SAO 65890/SKY# 31084/TD1 20187/TYC 2604-1774-1/UBV 14675/UBV M 22064/2MASS J17150285+3648329/PLX 3921.00/WEB 14244/Gaia DR2 1339952869194709120"
 {
-	DateUpdated     "2024-05-19"
+	DateUpdated     "2026-12-18"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              17 15 2.8342463677
 	Dec             36 48 32.981576254
@@ -12,11 +12,12 @@ Star "女床一/PI Her/WISE J171502.79+364832.7/Gaia DR3 1339952869195300608/HIP
 	Class           "K3II"
 	// Measures     
 	AbsMagn         -2.10
-	MassSol         3.7
-	RadSol          72
-	LumBol          1330
-	Teff            4170
-	FeH             -0.07
+	MassSol         3.77
+	RadSol          64.02
+	LumBol          1176
+	Teff            4223
+	FeH             0.01
+	Age             0.220
 }
 
 // Object * e Her  ---  High Proper Motion Star  ---  OID=@2896858   (@@53107,9)  ---  coobox=18372 
