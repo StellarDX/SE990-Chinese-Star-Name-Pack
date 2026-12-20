@@ -426,3 +426,32 @@ Star "OMI Lup C" // C在距离A 17天文单位 处
 		SemiMajorAxis   17
 	}
 }
+
+// Object * alf Lup  ---  beta Cep Variable  ---  OID=@3438793   (@@63930,0)  ---  coobox=21819 
+// Object types: beta Cep Variable,Double or Multiple Star,Variable Star,beta Cep Variable,Near-IR Source (λ < 3 µm),Star,Infra-Red Source,UV-emission Source,X-ray Source,beta Cep Variable Candidate 
+Star "ALF Lup A"
+{
+	DateUpdated     "2026-12-19"
+	ParentBody      "ALF Lup"
+	Class           "B1.5III"
+	AbsMagn         -4.3
+	MassSol         10.1
+	RadSol          7.46
+	LumBol          18200
+	Teff            24550
+	FeH             0.04
+	Age             0.016 // 0.02
+
+	BinaryOrbit     
+	{
+		Separation      12.7
+	}
+}
+
+Star "ALF Lup B"
+{
+	DateUpdated     "2026-12-19"
+	ParentBody      "ALF Lup"
+	Class           ""
+	MassSol         2.25
+}

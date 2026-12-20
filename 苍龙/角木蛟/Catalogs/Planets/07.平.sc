@@ -2,31 +2,26 @@
 // Object types: High Proper Motion Star,Spectroscopic Binary,High Proper Motion Star,Near-IR Source (λ < 3 µm),Double or Multiple Star,Variable Star,Star,Infra-Red Source,UV-emission Source,X-ray Source 
 Star "GAM Hya A"
 {
-	DateUpdated     "2024-05-21"
+	DateUpdated     "2026-12-19"
 	ParentBody      "GAM Hya"
 	Class           "G8IIIa"
 	AbsMagn         -0.15
-	MassSol         2.94
-	RadSol          16
-	LumBol          115
-	Teff            5087
-	FeH             -0.06
+	MassSol         2.90
+	RadSol          12.47
+	LumBol          96.8
+	Teff            5127
+	FeH             0.02
 	Age             0.372
 
-	BinaryOrbit // 双谱分光双星，但是伴星和轨道数据均未知，且Wikipedia页面只字未提
+	BinaryOrbit
 	{
-		RefPlane        "Equator"
-		SemiMajorAxis   0.54733877
-		Eccentricity    0
-		Inclination     0.998682499
-		AscendingNode   0
-		ArgOfPericenter 103.366109
-		MeanAnomaly     21.3234997
+		Separation      67.5 // 159
 	}
 }
 
 Star "GAM Hya B"
 {
 	ParentBody      "GAM Hya"
-	Class           "F1.9?"
+	Class           ""
+	MassSol         0.61
 }

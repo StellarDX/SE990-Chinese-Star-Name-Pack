@@ -21,12 +21,12 @@ Barycenter "BET Cen A"
 
 Star "BET Cen Aa"
 {
-	DateUpdated     "2024-08-02"
+	DateUpdated     "2026-12-20"
 	ParentBody      "BET Cen A"
 	Class           "B1III"
 	AbsMagn         -4.9
 	MassSol         12.02
-	RadSol          9.48
+	RadSol          9.16
 	LumBol          31600
 	Teff            25000
 	Age             0.0141
@@ -46,11 +46,11 @@ Star "BET Cen Aa"
 
 Star "BET Cen Ab"
 {
-	DateUpdated     "2024-08-02"
+	DateUpdated     "2026-12-20"
 	ParentBody      "BET Cen A"
 	Class           "B1III"
 	MassSol         10.58
-	RadSol          9.98
+	RadSol          8.56
 	LumBol          25100
 	Teff            23000
 }
@@ -59,8 +59,9 @@ Star "BET Cen Ab"
 // Object types: Double or Multiple Star,Star 
 Star "BET Cen B/TYC 9005-3919-2/** VOU 31B/CCDM J14038-6022B/WDS J14038-6022B"
 {
-	DateUpdated     "2024-08-02"
+	DateUpdated     "2026-12-20"
 	ParentBody      "BET Cen"
 	Class           "B1V"
 	MassSol         4.61
+	Age             0.0141
 }

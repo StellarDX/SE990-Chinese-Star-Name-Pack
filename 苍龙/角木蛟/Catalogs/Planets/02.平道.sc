@@ -1,15 +1,15 @@
 // Object * tet Vir  ---  Double or Multiple Star  ---  OID=@2112996   (@@43381,0)  ---  coobox=15472 
 // Object types: Near-IR Source (λ < 3 µm),Mid-IR Source (3 to 30 µm),Double or Multiple Star,Star,Infra-Red Source,UV-emission Source,X-ray Source 
 // NoirLab: https://www.ctio.noirlab.edu/~atokovin/stars/stars.php?cat=HIP&number=64238
-Remove "TET Vir (ABC)"{ParentBody "TET Vir"}
-Remove "TET Vir A"{ParentBody "TET Vir (ABC)"}
+//Remove "TET Vir (ABC)"{ParentBody "TET Vir"}
+Remove "TET Vir A"{ParentBody "TET Vir"}
 Remove "TET Vir Aa"{ParentBody "TET Vir A"}
 Remove "TET Vir Ab"{ParentBody "TET Vir A"}
-Remove "TET Vir B"{ParentBody "TET Vir (ABC)"}
-Remove "TET Vir C"{ParentBody "TET Vir"}
+Remove "TET Vir B"{ParentBody "TET Vir"}
+//Remove "TET Vir C"{ParentBody "TET Vir"}
 Barycenter "TET Vir Aab"
 {
-	ParentBody      "TET Vir"
+	ParentBody      "HIP 64238"
 	BinaryOrbit     
 	{
 		Period          8117
@@ -17,7 +17,7 @@ Barycenter "TET Vir Aab"
 	}
 }
 
-Barycenter "TET Vir Aa"
+/*Barycenter "TET Vir Aa"
 {
 	ParentBody      "TET Vir Aab"
 	BinaryOrbit     
@@ -31,20 +31,21 @@ Barycenter "TET Vir Aa"
 		ArgOfPericenter 124.8
 		MeanAnomaly     0
 	}
-}
+}*/
 
-Star "TET Vir Aa1"
+Star "TET Vir Aa"
 {
-	DateUpdated     "2024-05-20"
-	ParentBody      "TET Vir Aa"
+	DateUpdated     "2026-12-18"
+	ParentBody      "TET Vir Aab"
 	Class           "A1IVs"
 	AbsMagn         -0.52
 	MassSol         3.11
-	Radius          3733950.00904364 // 计算的值
-	LumBol          190
-	Teff            9250
+	RadSol          4.03
+	LumBol          130
+	Teff            9600
+	FeH             0.15
 
-	BinaryOrbit     
+	/*BinaryOrbit // 这个短周期更像是自转产生的
 	{
 		Period          17.8400
 		Eccentricity    0.330
@@ -53,16 +54,27 @@ Star "TET Vir Aa1"
 		Epoch           2440477.694775035604835
 		ArgOfPericenter 301.8
 		MeanAnomaly     0
+	}*/
+	BinaryOrbit     
+	{
+		Period          695.0000
+		Separation      111.146582638193 // 1.243 asec
+		Eccentricity    0.720
+		Inclination     74.7
+		AscendingNode   126.8
+		Epoch           2427913.363136969506741
+		ArgOfPericenter 124.8
+		MeanAnomaly     0
 	}
 }
 
-Star "TET Vir Aa2"
+/*Star "TET Vir Aa2"
 {
 	DateUpdated     "2024-05-20"
 	ParentBody      "TET Vir Aa"
 	Class           ""
 	MassSol         0.69
-}
+}*/
 
 Star "TET Vir Ab"
 {
@@ -75,7 +87,7 @@ Star "TET Vir Ab"
 Star "TET Vir B"
 {
 	DateUpdated     "2024-05-20"
-	ParentBody      "TET Vir"
+	ParentBody      "HIP 64238"
 	Class           ""
 	MassSol         1.53
 }

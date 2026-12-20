@@ -2,15 +2,26 @@
 // Object types: beta Cep Variable,beta Cep Variable,Spectroscopic Binary,Double or Multiple Star,Variable Star,Near-IR Source (λ < 3 µm),Star,Infra-Red Source,UV-emission Source,X-ray Source 
 Remove "Spica A" {ParentBody "Spica"}
 Remove "Spica B" {ParentBody "Spica"}
-Star "ALF Vir A"
+Barycenter "ALF Vir Aab"
 {
-	DateUpdated     "2024-05-19"
 	ParentBody      "ALF Vir"
+	BinaryOrbit
+	{
+		Period          6
+		Separation      8.9
+		PositionAngle   308
+	}
+}
+
+Star "ALF Vir Aa"
+{
+	DateUpdated     "2026-12-18"
+	ParentBody      "ALF Vir Aab"
 	Class           "B1III-IV"
 	AbsMagn         -3.5
-	MassSol         11.43
+	MassSol         10.0
 	RadSol          7.47
-	LumBol          20512
+	LumBol          20500
 	Teff            25300
 	Age             0.0125
 
@@ -18,24 +29,33 @@ Star "ALF Vir A"
 	{
 		PeriodDays      4.0145
 		SemiMajorAxisKm 19618740 // 28.20 RSun
-		Eccentricity    0.133
+		Eccentricity    0.108 // 0.125
 		Inclination     63.1
 		Epoch           2454189.4
-		ArgOfPericenter 75.6
+		ArgOfPericenter 52
 		MeanAnomaly     0
 	}
 }
 
-Star "ALF Vir B"
+Star "ALF Vir Ab"
 {
-	DateUpdated     "2024-05-19"
-	ParentBody      "ALF Vir"
+	DateUpdated     "2026-12-18"
+	ParentBody      "ALF Vir Aab"
 	Class           "B2V"
 	AbsMagn         -1.5
-	MassSol         7.21
+	MassSol         6.4
 	RadSol          3.74
-	LumBol          2254
+	LumBol          2300
 	Teff            20900
+}
+
+Star "Arista/ALF Vir Ac"
+{
+	DateUpdated     "2026-12-18"
+	ParentBody      "ALF Vir"
+	Class           ""
+	MassSol         1.4
+	RadSol          1.29 // 0.15 mas
 }
 
 // Object * zet Vir  ---  High Proper Motion Star  ---  OID=@2168382   (@@45894,13)  ---  coobox=15616 

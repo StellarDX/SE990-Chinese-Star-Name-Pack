@@ -83,7 +83,7 @@ Star "柱四(角宿)/TAU1 Lup/HIP 70574/Gaia DR3 6099307559847568512/TIC 1270258
 Remove "HD 125823"
 Star "柱五(角宿)/a Cen/HIP 70300/Gaia DR3 6116497702589633152/TIC 167480388/CD-38 9329/CEL 4317/CPC 18 6946/CPD-38 5821/CSV 7125/GC 19377/GCRV 8396/GEN# +1.00125823/GSC 07809-02783/HD 125823/HGAM 2024/HIC 70300/HR 5378/JP11 2504/PPM 292560/ROT 2062/SAO 205497/SKY# 26218/TD1 17429/TYC 7809-2783-1/UBV 12600/UBV M 20141/V* V761 Cen/[B10] 3688/2MASS J14230223-3930425/ALS 14997/Renson 35910/uvby98 100125823/WEB 12205/Gaia DR2 6116497702589633152"
 {
-	DateUpdated     "2024-05-21"
+	DateUpdated     "2026-12-19"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              14 23 2.2387240143
 	Dec             -39 30 42.5445597
@@ -92,11 +92,12 @@ Star "柱五(角宿)/a Cen/HIP 70300/Gaia DR3 6116497702589633152/TIC 167480388/
 	Class           "B2V"
 	// Measures     
 	AbsMagn         -1.27
-	MassSol         5.69
-	RadSol          3.7
-	LumBol          1175
-	Teff            17700
+	MassSol         5.4501
+	RadSol          3.0071
+	LumBol          1019
+	Teff            18863
 	RotationPeriod  211.625856
+	Age             0.02361
 }
 
 // Object * psi Cen  ---  High Proper Motion Star  ---  OID=@2265863   (@@47581,10)  ---  coobox=16360 
@@ -159,7 +160,7 @@ StarBarycenter "柱九(角宿)/i Cen/GJ 9459/GJ 525.1/HIP 67153/Gaia DR3 6171375
 Remove "IOT Cen"
 Star "柱十一(角宿)/IOT Cen/GJ 9441/GJ 508.1/HIP 65109/Gaia DR3 6165699748417797504/TIC 30753143/PLX 3048/CD-36 8497/CPC 18 6388/CPD-36 5880/FK5 496/GC 18039/GCRV 7925/GEN# +1.00115892/HD 115892/HIC 65109/HR 5028/IRAS 13177-3626/JP11 2385/LTT 5138/N30 3057/NLTT 33743/PMC 90-93 352/PPM 291265/ROT 1956/SACS 287/SAO 204371/SKY# 24636/SRS 30496/UBV 12043/UBV M 19277/[B10] 3452/uvby98 100115892/2MASS J13203582-3642443/PLX 3048.00/TYC 7275-2074-1/WEB 11498/Gaia DR2 6165699748415726848"
 {
-	DateUpdated     "2024-05-21"
+	DateUpdated     "2026-12-19"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              13 20 35.8128156095
 	Dec             -36 42 44.29649241
@@ -168,10 +169,10 @@ Star "柱十一(角宿)/IOT Cen/GJ 9441/GJ 508.1/HIP 65109/Gaia DR3 616569974841
 	Class           "kA1.5hA3mA3Va"
 	// Measures     
 	AbsMagn         1.47
-	MassSol         2.5
-	Radius          1597956.43767885 // 计算的值
-	LumBol          26
-	Teff            8600
+	MassSol         2.03
+	RadSol          1.9
+	LumBol          22.91
+	Teff            9160
 	FeH             -0.46
 	Age             0.35
 }

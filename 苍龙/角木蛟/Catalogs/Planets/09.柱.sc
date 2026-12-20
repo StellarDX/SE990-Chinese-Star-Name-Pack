@@ -213,12 +213,12 @@ Remove "1 Cen A" {ParentBody "1 Cen"}
 Remove "1 Cen B" {ParentBody "1 Cen"}
 Star "1 Cen A"
 {
-	DateUpdated     "2024-05-21"
+	DateUpdated     "2026-12-19"
 	ParentBody      "GJ 9459"
 	Class           "F2V"
 	AbsMagn         2.81
 	MassSol         1.35
-	Radius          1178871.3037575 // 计算的值
+	RadSol          1.86
 	LumBol          5.857
 	Teff            6898
 	FeH             -0.09

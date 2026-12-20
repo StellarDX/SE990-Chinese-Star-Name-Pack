@@ -4,23 +4,23 @@ Remove "ZET Cen A" {ParentBody "ZET Cen"}
 Remove "ZET Cen B" {ParentBody "ZET Cen"}
 Star "ZET Cen A"
 {
-	DateUpdated     "2024-05-21"
+	DateUpdated     "2026-12-19"
 	ParentBody      "HIP 68002"
 	Class           "B2.5IV"
 	AbsMagn         -2.79
-	MassSol         7.8
-	RadSol          5.80
-	LumBol          9339.51969991331 // 计算的值
-	Teff            23561
-	RotationPeriod  36 // Vsini = 235 km/s
-	Age             0.0398
+	MassSol         8.9
+	RadSol          4.8
+	LumBol          4951.027127170894 // 计算的值
+	Teff            22100
+	Age             0.016
 
 	BinaryOrbit     
 	{
-		PeriodDays      8.024
-		Separation      0.14 // 0.08, 0.0014 asec
+		PeriodDays      8.02352
+		Separation      0.20
 		Eccentricity    0.5
-		Epoch           2413719.321
+		Inclination     60
+		Epoch           2429798.46
 		ArgOfPericenter 110
 		MeanAnomaly     0
 	}
@@ -28,10 +28,13 @@ Star "ZET Cen A"
 
 Star "ZET Cen B"
 {
-	DateUpdated     "2024-05-21"
+	DateUpdated     "2026-12-19"
 	ParentBody      "HIP 68002"
 	Class           ""
-	MassSol         3.9 // 可能的值
+	MassSol         7.0
+	RadSol          3.7
+	LumBol          1973.182100612313 // 计算的值
+	Teff            20000
 }
 
 // Object * d Cen  ---  Double or Multiple Star  ---  OID=@2180088   (@@45260,11)  ---  coobox=16290 
@@ -175,15 +178,14 @@ Remove "Muhlifain A" {ParentBody "Muhlifain"}
 Remove "Muhlifain B" {ParentBody "Muhlifain"}
 Star "GAM Cen A"
 {
-	DateUpdated     "2024-05-21"
+	DateUpdated     "2026-12-19"
 	ParentBody      "GAM Cen"
 	Class           "A1IV"
 	AbsMagn         -0.81
-	MassSol         2.91
-	Radius          3415142.8788322 // log(g) = 3.52 cm/s^2
-	LumBol          147.70439484341887 // 计算的值
-	Teff            9082
-	FeH             -0.29
+	MassSol         2.8
+	RadSol          3.8
+	LumBol          95
+	Teff            9300
 
 	BinaryOrbit     
 	{
@@ -200,7 +202,11 @@ Star "GAM Cen A"
 
 Star "GAM Cen B"
 {
-	DateUpdated     "2024-05-21"
+	DateUpdated     "2026-12-19"
 	ParentBody      "GAM Cen"
 	Class           "A0IV"
+	MassSol         2.8
+	RadSol          3.8
+	LumBol          95
+	Teff            9300
 }
