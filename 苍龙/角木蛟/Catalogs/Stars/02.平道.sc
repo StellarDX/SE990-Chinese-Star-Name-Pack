@@ -17,7 +17,7 @@ StarBarycenter "平道一/TET Vir/HIP 64238/Gaia DR3 3629615946329315456/WISEA J
 Remove "82 Vir"
 Star "平道二/m Vir/HIP 66803/Gaia DR3 3618198617586733312/TIC 743613/PLX 3126/82 Vir/BD-07 3674/FK5 1355/GC 18509/GCRV 8095/GEN# +1.00119149/GSC 05546-01582/HD 119149/HIC 66803/HR 5150/IRAS 13389-0827/IRC -10293/N30 3119/NSV 6390/PMC 90-93 947/PPM 196772/RAFGL 1643/SACS 297/SAO 139490/SKY# 25170/TYC 5546-1582-1/UBV 12249/UBV M 19635/YZ 98 4882/[DS98] 194/[HFE83] 968/2MASS J13413677-0842110/PLX 3126.00/WEB 11778/Gaia DR2 3618198617586494080"
 {
-	DateUpdated     "2024-05-20"
+	DateUpdated     "2026-12-21"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              13 41 36.7700844816
 	Dec             -8 42 10.729027692
@@ -25,9 +25,10 @@ Star "平道二/m Vir/HIP 66803/Gaia DR3 3618198617586733312/TIC 743613/PLX 3126
 	AppMagn         5.01
 	Class           "M1III"
 	// Measures     
-	AbsMagn         -1.31
-	MassSol         0.946473434289405 // log(g) = 0.714 cm/s^2
-	RadSol          70.81
-	LumBol          887.925
+	AbsMagn         -0.7
+	MassSol         6.5
+	RadSol          54
+	LumBol          812
 	Teff            3675
+	Age             0.050
 }

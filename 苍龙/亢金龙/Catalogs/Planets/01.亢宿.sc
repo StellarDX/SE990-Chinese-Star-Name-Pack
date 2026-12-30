@@ -2,15 +2,15 @@
 // Object types: Rotating Variable,High Proper Motion Star,High Proper Motion Star,Mid-IR Source (3 to 30 µm),Double or Multiple Star,High Proper Motion Star,Variable Star,Near-IR Source (λ < 3 µm),Star,Infra-Red Source,UV-emission Source,X-ray Source 
 Star "IOT Vir A"
 {
-	DateUpdated     "2024-05-23"
+	DateUpdated     "2026-12-20"
 	ParentBody      "IOT Vir"
 	Class           "F7III"
 	AbsMagn         2.4
-	MassSol         1.5
-	RadSol          2.5
-	LumBol          8.7
-	Teff            6282
-	FeH             -0.11
+	MassSol         1.44
+	RadSol          2.89
+	LumBol          10.2
+	Teff            6055
+	FeH             -0.28
 
 	BinaryOrbit     
 	{
@@ -27,7 +27,7 @@ Star "IOT Vir A"
 
 Star "IOT Vir B"
 {
-	DateUpdated     "2024-05-23"
+	DateUpdated     "2026-12-20"
 	ParentBody      "IOT Vir"
 	Class           ""
 	MassSol         0.6

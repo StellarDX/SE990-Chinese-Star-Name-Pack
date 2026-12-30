@@ -25,7 +25,7 @@ Star "左摄提一/OMI Boo/GJ 9493/HIP 72125/Gaia DR3 1234775751543356928/TIC 45
 Remove "PI Boo"
 StarBarycenter "左摄提二/** STF 1864/ADS 9338/CCDM J14407+1625/IDS 14360+1651/WDS J14407+1625"
 {
-	DateUpdated     "2024-05-23"
+	DateUpdated     "2026-12-30"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              14 40 43.5589117488
 	Dec             16 25 5.975961096
@@ -37,9 +37,10 @@ StarBarycenter "左摄提二/** STF 1864/ADS 9338/CCDM J14407+1625/IDS 14360+165
 // Object * zet Boo  ---  Double or Multiple Star  ---  OID=@2287397   (@@47998,4)  ---  coobox=14170 
 // Object types: Near-IR Source (λ < 3 µm),Double or Multiple Star,Variable Star,Star,Infra-Red Source,UV-emission Source 
 Remove "ZET Boo"
-StarBarycenter "左摄提三/ZET Boo/HIP 71795/Gaia DR3 1185648953539868800/GEN# +1.00129247/TIC 416608593/PLX 3320/WDS J14411+1344AB/30 Boo/ADS 9343 AB/AG+13 1410/BD+14 2770/CCDM J14411+1344AB/CSI+14 2770 1/GAT 1021/GC 19777/GCRV 8537/GSC 00917-01471/HIC 71795/IDS 14364+1409 AB/N30 3317/NSV 6766/PPM 400195/SAO 101145/TD1 17636/UBV 12802/YZ 13 5180/2MASS J14410892+1343419/** STF 1865AB/AKARI-IRC-V1 J1441089+134341/IRAS 14387+1356"
+Remove "HIP 71759"
+StarBarycenter "WDS J14411+1344/ADS 9343/CCDM J14411+1344/IDS 14364+1409/** STF 1865"
 {
-	DateUpdated     "2024-05-23"
+	DateUpdated     "2026-12-30"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              14 41 8.95158
 	Dec             13 43 41.8967
