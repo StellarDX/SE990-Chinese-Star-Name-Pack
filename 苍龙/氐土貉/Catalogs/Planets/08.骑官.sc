@@ -46,42 +46,65 @@ Star "GAM Lup B"
 Remove "KAP Cen A" {ParentBody "KAP Cen"}
 Remove "KAP Cen Aa" {ParentBody "KAP Cen A"}
 Remove "KAP Cen Ab" {ParentBody "KAP Cen A"}
-Remove "KAP Cen B" {ParentBody "KAP Cen"} // C为光学伴星
+Remove "KAP Cen B" {ParentBody "KAP Cen"}
+Barycenter "KAP Cen AB"
+{
+	ParentBody      "Gaia DR3 5908713025970995584"
+	BinaryOrbit     
+	{
+		Period          3200
+		Separation      73.3491523683899 // 0.2597 asec
+	}
+}
+
 Star "KAP Cen A"
 {
-	DateUpdated     "2024-05-26"
-	ParentBody      "Gaia DR3 5908713025970995584"
-	Class           "B2IV"
+	DateUpdated     "2026-12-31"
+	ParentBody      "KAP Cen AB"
+	Class           "B2V"
 	AbsMagn         -2.2
-	MassSol         7.2
+	MassSol         8.38
 	RadSol          4.4
 	LumBol          2500
-	Teff            19800
+	Teff            20900
 	Age             0.0182
 
-	BinaryOrbit // VB6_Tok2022f HDS2116Aa,Ab Gr.3
+	BinaryOrbit // 2022MNRAS.509.4229G
 	{
-		Period          9.8281
-		Separation      9.16758890546799 // 0.078 asec
-		Eccentricity    0.773
-		Inclination     93.9
-		AscendingNode   155.0
-		Epoch           2457144.061547611374408
-		ArgOfPericenter 340.0
+		Period          58.52
+		Separation      33.72502937720057 // 0.287 asec
+		Eccentricity    0.304
+		Inclination     90.9
+		AscendingNode   156.1
+		Epoch           2455598.721804569
+		ArgOfPericenter 35.1
 		MeanAnomaly     0
 	}
 }
 
 Star "KAP Cen B"
 {
-	DateUpdated     "2024-05-26"
+	DateUpdated     "2026-12-31"
+	ParentBody      "KAP Cen AB"
+	Class           "B3V"
+	MassSol         4.41
+	Teff            18800
+}
+
+Star "KAP Cen C"
+{
+	DateUpdated     "2026-12-31"
 	ParentBody      "Gaia DR3 5908713025970995584"
-	Class           ""
-	MassSol         5
+	Class           "K2V"
+	MassSol         0.67
+	RadSol          0.6413621085168311 // log(g) = 4.65 cm/s^2
+	LumBol          0.20166886594805938 // 计算的值
+	Teff            4830
 }
 
 // Object * lam Lup  ---  Spectroscopic Binary  ---  OID=@3472518   (@@63907,1)  ---  coobox=21867 
 // Object types: Double or Multiple Star,Spectroscopic Binary,Pulsating Variable,Mid-IR Source (3 to 30 µm),Double or Multiple Star,Near-IR Source (λ < 3 µm),Star,Infra-Red Source,UV-emission Source 
+// NoirLab: https://www.ctio.noirlab.edu/~atokovin/stars/stars.php?cat=HIP&number=74117
 Remove "LAM Lup A" {ParentBody "LAM Lup"}
 Remove "LAM Lup B" {ParentBody "LAM Lup"}
 Barycenter "LAM Lup A"

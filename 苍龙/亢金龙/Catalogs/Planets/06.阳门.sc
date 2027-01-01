@@ -28,14 +28,15 @@ Star "HD 129116 B"
 	MassSol         4.4
 }
 
-Planet	"b Cen b"
+Remove "b Cen b" {ParentBody "b Cen"}
+Planet	"b Cen (AB)b"
 {
-	ParentBody     "b Cen"
+	ParentBody     "HD 129116"
 	DiscMethod     "Imaging"
 	DiscDate       "2021"
 	Class          "GasGiant"
 	MassJup        10.9
-	Radius         79356.12
+	Radius         79351.68
 
 	Surface {Preset "neptune_frigid_default.cfg"}
 
