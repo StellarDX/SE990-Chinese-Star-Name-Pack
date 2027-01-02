@@ -1,24 +1,15 @@
 // Object * ome Sco  ---  beta Cep Variable  ---  OID=@2509131   (@@50349,3)  ---  coobox=16607 
 // Object types: beta Cep Variable,Mid-IR Source (3 to 30 µm),Near-IR Source (λ < 3 µm),beta Cep Variable,Star,Infra-Red Source,UV-emission Source 
 Remove "OME1 Sco"
-Star "钩钤一/OME Sco/HIP 78933/Gaia DR3 6244010505608714368/TIC 161828468/9 Sco/OME1 Sco/BD-20 4405/CEL 4413/GC 21639/GCRV 9260/GEN# +1.00144470/GSC 06212-01711/HD 144470/HGAM 650/HIC 78933/HR 5993/IRAS 16038-2032/JP11 2708/MCW 558/PPM 265127/ROT 2278/SAO 184123/SKY# 29082/TD1 18860/TYC 6212-1711-1/UBV 13636/UBV M 21154/[B10] 4093/[SC96] Oph 29/uvby98 100144470/2MASS J16064842-2040088/ALS 14817/WEB 13343/Gaia DR2 6244010505607465984/WISEA J160648.41-204009.1"
+StarBarycenter "钩钤一/OME Sco/HIP 78933/Gaia DR3 6244010505608714368/TIC 161828468/9 Sco/OME1 Sco/BD-20 4405/CEL 4413/GC 21639/GCRV 9260/GEN# +1.00144470/GSC 06212-01711/HD 144470/HGAM 650/HIC 78933/HR 5993/IRAS 16038-2032/JP11 2708/MCW 558/PPM 265127/ROT 2278/SAO 184123/SKY# 29082/TD1 18860/TYC 6212-1711-1/UBV 13636/UBV M 21154/[B10] 4093/[SC96] Oph 29/uvby98 100144470/2MASS J16064842-2040088/ALS 14817/WEB 13343/Gaia DR2 6244010505607465984/WISEA J160648.41-204009.1"
 {
-	DateUpdated     "2024-05-28"
+	DateUpdated     "2026-01-01"
 	// Coordinate System: ICRS, Epoch: J2000, Equinox: 2000 
 	RA              16 6 48.4249866846
 	Dec             -20 40 9.079866331
 	Parallax        7.0956
 	AppMagn         3.97
 	Class           "B1V"
-	// Measures     
-	AbsMagn         -1.87
-	MassSol         11.4
-	RadSol          6.6
-	LumBol          9120
-	Teff            26530
-	FeH             -0.45
-	RotationPeriod  14.4
-	Age             0.005
 }
 
 // Object * ome02 Sco  ---  High Proper Motion Star  ---  OID=@2509082   (@@50344,5)  ---  coobox=16607 

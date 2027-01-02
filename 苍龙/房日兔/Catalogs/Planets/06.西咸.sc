@@ -39,23 +39,24 @@ Barycenter "KSI Sco AB"
 // Object types: High Proper Motion Star,Double or Multiple Star,Star 
 Star "KSI Sco A/GJ 9540 A/Gaia DR3 4343066192373820800/ADS 9909 A/BD-10 4237A/CCDM J16044-1123A/CSI-10 4237 2/HD 144070/HR 5978/IDS 15589-1106 A/JP11 2701/ROT 2271/WDS J16044-1122A/** STF 1998A/PMSC 15589-1105B/UCAC4 394-061369/TYC 5619-1257-1/Gaia DR2 4343066192367555200"
 {
-	DateUpdated     "2024-05-28"
+	DateUpdated     "2027-01-02"
 	ParentBody      "KSI Sco AB"
 	Parallax        35.6576
 	AppMagn         5.16
 	Class           "F4(V)"
 	AbsMagn         2.92 // 计算的值
 	MassSol         1.53
+	Teff            6532
 
-	BinaryOrbit // Tok 2020
+	BinaryOrbit // 2026ApJS..286...72W
 	{
-		Period          45.8640
-		Separation      18.7057653460472 // 0.667 asec
-		Eccentricity    0.737
-		Inclination     34.4
-		AscendingNode   23.9
-		Epoch           2450527.333874494768679
-		ArgOfPericenter 165.6
+		Period          45.957
+		Separation      15.8
+		Eccentricity    0.73496
+		Inclination     36.98
+		AscendingNode   18.29
+		Epoch           2467325.5
+		ArgOfPericenter 351.81
 		MeanAnomaly     0
 	}
 }
@@ -64,30 +65,28 @@ Star "KSI Sco A/GJ 9540 A/Gaia DR3 4343066192373820800/ADS 9909 A/BD-10 4237A/CC
 // Object types: High Proper Motion Star,Double or Multiple Star,Star 
 Star "KSI Sco B/GJ 9540 B/Gaia DR3 4343066192373234048/ADS 9909 B/BD-10 4237B/CCDM J16044-1123B/CSI-10 4237 3/GCRV 9238/HD 144069/HR 5977/IDS 15589-1106 B/SKY# 29017/WDS J16044-1122B/** STF 1998B/PMSC 15589-1105A/TYC 5619-1257-2/WEB 13311/Gaia DR2 4343066192373234048/51 Lib"
 {
-	DateUpdated     "2024-05-28"
+	DateUpdated     "2027-01-02"
 	ParentBody      "KSI Sco AB"
 	Parallax        36.117
 	AppMagn         4.87
 	Class           "F5V"
 	AbsMagn         2.66 // 计算的值
 	MassSol         1.53
+	Teff            6532
 }
 
 // Object * ksi Sco C  ---  High Proper Motion Star  ---  OID=@2579129   (@@49958,19)  ---  coobox=16798 
 // Object types: High Proper Motion Star,Mid-IR Source (3 to 30 µm),Near-IR Source (λ < 3 µm),Double or Multiple Star,Star 
 Star "KSI Sco C/GJ 9540 C/Gaia DR3 4343066192373826176/ADS 9909 C/BD-10 4237C/CCDM J16044-1123C/CSI-10 4237 1/GC 21594/GCRV 9239/GEN# +1.00144070C/SAO 159666/UBV 13607/WDS J16044-1122C/PMSC 15589-1105C/** STF 1998C/UCAC4 394-061370/WISE J160422.40-112219.4/WEB 13313/Gaia DR2 4343066192373234688/DENIS J160422.6-112217"
 {
-	DateUpdated     "2024-05-28"
+	DateUpdated     "2027-01-02"
 	ParentBody      "KSI Sco ABC"
 	Parallax        35.8528
 	AppMagn         7.30
 	Class           "G1V"
 	AbsMagn         5.07 // 计算的值
-	MassKg          1.76307969290497e+30 // log(g) = 4.399 cm/s^2
-	RadSol          0.984956 // Gaia DR3
-	LumBol          0.816796180508421 // 计算的值
-	Teff            5529
-	FeH             0.063
+	MassSol         1.00
+	Teff            5705
 }
 
 Barycenter "** STF 1999/ADS 9910/CCDM J16044-1123DE/PMSC 15589-1105DE/WDS J16044-1127"
@@ -139,14 +138,16 @@ Star "HD 144088/GJ 9541 B/HIP 78739/Gaia DR3 4343064508746082304/TIC 49777150/AD
 // Object types: Be Star,Mid-IR Source (3 to 30 µm),Emission-line Star,Variable Star,Near-IR Source (λ < 3 µm),Star,Infra-Red Source,UV-emission Source 
 Star "48 Lib A"
 {
-	DateUpdated     "2024-05-28"
+	DateUpdated     "2027-01-02"
 	ParentBody      "48 Lib"
 	Class           "B5IIIp_sh"
 	AbsMagn         -0.83
 	MassSol         6.07
 	RadSol          4.12
 	LumBol          1100
-	Teff            7612
-	RotationPeriod  10 // Vsini = 400 Km/s
+	Teff            18000
+	RotationPeriod  9.6
 	Oblateness      0.3
+	Obliquity       85
+	Age             0.010
 }

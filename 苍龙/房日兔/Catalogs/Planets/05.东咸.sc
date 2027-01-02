@@ -31,3 +31,34 @@ Star "CHI Oph B"
 	Class           ""
 	MassSol         0.19 // 需要引用
 }
+
+// Object * ome Oph  ---  alpha2 CVn Variable  ---  OID=@2509939   (@@51022,2)  ---  coobox=16981 
+// Object types: alpha2 CVn Variable,Near-IR Source (λ < 3 µm),Variable Star,Star,Infra-Red Source,UV-emission Source,X-ray Source 
+// 参考文献：https://academic.oup.com/mnras/article/521/4/5232/7084044
+Star "OME Oph A"
+{
+	DateUpdated     "2027-01-01"
+	ParentBody      "HIP 80975"
+	Class           "AVpSrEuCr"
+	AbsMagn         0.88
+	MassSol         2.25
+	RadSol          2.97
+	LumBol          34.7
+	Teff            8150
+	FeH             -0.47
+	RotationPeriod  55.692
+	Age             0.860
+
+	BinaryOrbit     
+	{
+		Separation      0.41 // 6.7
+	}
+}
+
+Star "OME Oph B"
+{
+	DateUpdated     "2027-01-01"
+	ParentBody      "HIP 80975"
+	Class           "WD"
+	MassSol         0.38 // 0.5
+}
